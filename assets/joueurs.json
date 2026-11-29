@@ -1355,19 +1355,35 @@
 }
 ],
 "niveau": {
-"dans": 5,
+"dans": 95,
 "niveau": 3,
 "pour": 150,
-"rang": 8,
+"rang": 7,
 "titre": "Novice",
-"xp": 230
+"xp": 320
 },
 "nom": "QtnRBT",
 "passeport": {
 "etapes": 2,
 "fini": false
 },
-"vu": "2026-11-23"
+"rush": {
+"elo": [
+{
+"defaites": 0,
+"elo": 1016,
+"mode": "HikaBrain 1v1",
+"victoires": 1
+}
+],
+"hika": {
+"kills": 6,
+"parties": 2,
+"points": 10,
+"victoires": 2
+}
+},
+"vu": "2026-11-29"
 },
 "ratisseur": {
 "niveau": {
@@ -1481,19 +1497,35 @@
 ],
 "grade": "Joueur",
 "niveau": {
-"dans": 75,
+"dans": 122,
 "niveau": 5,
 "pour": 200,
 "rang": 4,
 "titre": "Novice",
-"xp": 625
+"xp": 672
 },
 "nom": "ScrYn0",
 "passeport": {
 "etapes": 1,
 "fini": false
 },
-"vu": "2026-11-24"
+"rush": {
+"elo": [
+{
+"defaites": 1,
+"elo": 984,
+"mode": "HikaBrain 1v1",
+"victoires": 0
+}
+],
+"hika": {
+"kills": 1,
+"parties": 2,
+"points": 0,
+"victoires": 0
+}
+},
+"vu": "2026-11-29"
 },
 "shadowclaw2134": {
 "nom": "ShadowClaw2134",
@@ -1733,7 +1765,7 @@
 "dans": 25,
 "niveau": 3,
 "pour": 150,
-"rang": 7,
+"rang": 8,
 "titre": "Novice",
 "xp": 250
 },

@@ -420,7 +420,16 @@
   "elo": [
    {
     "mode": "HikaBrain 1v1",
-    "top": []
+    "top": [
+     {
+      "nom": "QtnRBT",
+      "valeur": 1016
+     },
+     {
+      "nom": "ScrYn0",
+      "valeur": 984
+     }
+    ]
    },
    {
     "mode": "HikaBrain 2v2",
@@ -465,11 +474,19 @@
   ],
   "hika_victoires": [
    {
+    "nom": "QtnRBT",
+    "valeur": 2
+   },
+   {
     "nom": "EP_ByBy",
     "valeur": 1
    }
   ],
   "hika_points": [
+   {
+    "nom": "QtnRBT",
+    "valeur": 10
+   },
    {
     "nom": "EP_ByBy",
     "valeur": 5
@@ -510,7 +527,7 @@
   {
    "nom": "ScrYn0",
    "valeur": 5,
-   "xp": 625,
+   "xp": 672,
    "titre": "Novice"
   },
   {
@@ -526,15 +543,15 @@
    "titre": "Novice"
   },
   {
-   "nom": "thimote0270",
+   "nom": "QtnRBT",
    "valeur": 3,
-   "xp": 250,
+   "xp": 320,
    "titre": "Novice"
   },
   {
-   "nom": "QtnRBT",
+   "nom": "thimote0270",
    "valeur": 3,
-   "xp": 230,
+   "xp": 250,
    "titre": "Novice"
   },
   {
@@ -573,5 +590,5 @@
    }
   ]
  },
- "maj": "2026-11-29T15:07"
+ "maj": "2026-11-29T23:07"
 }
