@@ -313,7 +313,7 @@
 "dans": 10,
 "niveau": 1,
 "pour": 100,
-"rang": 19,
+"rang": 20,
 "titre": "Novice",
 "xp": 10
 },
@@ -551,7 +551,7 @@
 "dans": 12,
 "niveau": 1,
 "pour": 100,
-"rang": 16,
+"rang": 17,
 "titre": "Novice",
 "xp": 12
 },
@@ -617,7 +617,7 @@
 "dans": 12,
 "niveau": 1,
 "pour": 100,
-"rang": 17,
+"rang": 18,
 "titre": "Novice",
 "xp": 12
 },
@@ -932,7 +932,7 @@
 "dans": 11,
 "niveau": 1,
 "pour": 100,
-"rang": 18,
+"rang": 19,
 "titre": "Novice",
 "xp": 11
 },
@@ -996,7 +996,7 @@
 "dans": 10,
 "niveau": 1,
 "pour": 100,
-"rang": 20,
+"rang": 21,
 "titre": "Novice",
 "xp": 10
 },
@@ -1893,12 +1893,12 @@
 },
 "zdervert42": {
 "niveau": {
-"dans": 10,
+"dans": 14,
 "niveau": 1,
 "pour": 100,
-"rang": 21,
+"rang": 16,
 "titre": "Novice",
-"xp": 10
+"xp": 14
 },
 "nom": "zdervert42",
 "passeport": {
