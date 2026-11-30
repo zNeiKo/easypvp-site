@@ -112,17 +112,8 @@
  ],
  "dropper": {
   "semaine": {
-   "nom": "Cité céleste",
-   "top": [
-    {
-     "nom": "NeiKoTV",
-     "valeur": 5886
-    },
-    {
-     "nom": "ScrYn0",
-     "valeur": 6732
-    }
-   ]
+   "nom": "Pyramide",
+   "top": []
   },
   "complet": [
    {
@@ -590,5 +581,5 @@
    }
   ]
  },
- "maj": "2026-11-29T23:07"
+ "maj": "2026-11-30T06:07"
 }
