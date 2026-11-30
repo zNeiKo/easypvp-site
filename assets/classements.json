@@ -559,10 +559,10 @@
   }
  ],
  "votes": {
-  "mois": "novembre 2026",
-  "cle": "2026-11",
-  "total": 21,
-  "votants": 4,
+  "mois": "décembre 2026",
+  "cle": "2026-12",
+  "total": 0,
+  "votants": 0,
   "paliers": [
    {
     "votes": 100,
@@ -581,5 +581,5 @@
    }
   ]
  },
- "maj": "2026-11-30T06:07"
+ "maj": "2026-12-01T00:07"
 }
