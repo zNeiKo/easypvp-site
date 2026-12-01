@@ -150,12 +150,7 @@
 "fini": false
 },
 "practice": {
-"elo": {
-"Debuff": 1012
-},
-"rangs": {
-"Debuff": 1
-},
+"elo": {},
 "victoires": 1
 },
 "vu": "2026-11-22"
@@ -494,15 +489,6 @@
 "passeport": {
 "etapes": 0,
 "fini": false
-},
-"practice": {
-"elo": {
-"GApple": 994
-},
-"rangs": {
-"GApple": 2
-},
-"victoires": 0
 },
 "vu": "2026-11-12"
 },
@@ -1272,15 +1258,6 @@
 "etapes": 0,
 "fini": false
 },
-"practice": {
-"elo": {
-"Debuff": 988
-},
-"rangs": {
-"Debuff": 2
-},
-"victoires": 0
-},
 "vu": "2026-11-22"
 },
 "ouicestmoi52": {
@@ -1402,6 +1379,7 @@
 "vu": "2026-11-29"
 },
 "ratisseur": {
+"grade": "Joueur",
 "niveau": {
 "dans": 71,
 "niveau": 1,
@@ -1416,12 +1394,7 @@
 "fini": false
 },
 "practice": {
-"elo": {
-"GApple": 1006
-},
-"rangs": {
-"GApple": 1
-},
+"elo": {},
 "victoires": 1
 },
 "vu": "2026-11-12"

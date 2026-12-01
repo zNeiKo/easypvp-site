@@ -42,34 +42,7 @@
   }
  ],
  "practice": {
-  "kits": [
-   {
-    "kit": "Debuff",
-    "top": [
-     {
-      "nom": ".rangernoah2508",
-      "valeur": 1012
-     },
-     {
-      "nom": "noya_oha",
-      "valeur": 988
-     }
-    ]
-   },
-   {
-    "kit": "GApple",
-    "top": [
-     {
-      "nom": "ratisseur",
-      "valeur": 1006
-     },
-     {
-      "nom": "freddyeatpotato",
-      "valeur": 994
-     }
-    ]
-   }
-  ],
+  "kits": [],
   "victoires": [
    {
     "nom": "frelons_",
@@ -581,5 +554,5 @@
    }
   ]
  },
- "maj": "2026-12-01T00:07"
+ "maj": "2026-12-01T06:07"
 }
