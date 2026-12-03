@@ -534,8 +534,8 @@
  "votes": {
   "mois": "décembre 2026",
   "cle": "2026-12",
-  "total": 0,
-  "votants": 0,
+  "total": 1,
+  "votants": 1,
   "paliers": [
    {
     "votes": 100,
@@ -554,5 +554,5 @@
    }
   ]
  },
- "maj": "2026-12-01T06:07"
+ "maj": "2026-12-03T17:07"
 }
