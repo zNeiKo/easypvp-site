@@ -916,12 +916,12 @@
 },
 "kyoooo_o": {
 "niveau": {
-"dans": 67,
-"niveau": 3,
-"pour": 150,
-"rang": 8,
+"dans": 41,
+"niveau": 4,
+"pour": 175,
+"rang": 7,
 "titre": "Novice",
-"xp": 292
+"xp": 416
 },
 "nom": "Kyoooo_o",
 "passeport": {
@@ -1463,7 +1463,7 @@
 "dans": 95,
 "niveau": 3,
 "pour": 150,
-"rang": 7,
+"rang": 8,
 "titre": "Novice",
 "xp": 320
 },
