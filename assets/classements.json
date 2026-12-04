@@ -513,6 +513,12 @@
    "titre": "Novice"
   },
   {
+   "nom": "Kyoooo_o",
+   "valeur": 3,
+   "xp": 292,
+   "titre": "Novice"
+  },
+  {
    "nom": "thimote0270",
    "valeur": 3,
    "xp": 250,
@@ -522,12 +528,6 @@
    "nom": ".RangerNoah2508",
    "valeur": 2,
    "xp": 110,
-   "titre": "Novice"
-  },
-  {
-   "nom": "Chouw3ps",
-   "valeur": 1,
-   "xp": 72,
    "titre": "Novice"
   }
  ],
@@ -554,5 +554,5 @@
    }
   ]
  },
- "maj": "2026-12-03T17:07"
+ "maj": "2026-12-04T17:07"
 }
