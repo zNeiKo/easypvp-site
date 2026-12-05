@@ -431,6 +431,11 @@
 }
 ],
 "grade": "Joueur",
+"ile": {
+"nom": "ezzz",
+"rang": 4,
+"valeur": 110
+},
 "niveau": {
 "dans": 111,
 "niveau": 3,
