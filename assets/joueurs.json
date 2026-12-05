@@ -11,6 +11,22 @@
 "nom": "3L1_K0PT3R",
 "vu": "2026-09-22"
 },
+"718934598237634": {
+"niveau": {
+"dans": 0,
+"niveau": 1,
+"pour": 100,
+"rang": 74,
+"titre": "Novice",
+"xp": 0
+},
+"nom": "718934598237634",
+"passeport": {
+"etapes": 0,
+"fini": false
+},
+"vu": "2026-12-05"
+},
 "_drawzen_": {
 "grade": "Joueur",
 "nom": "_DrawZen_",
@@ -300,7 +316,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 75,
+"rang": 76,
 "titre": "Novice",
 "xp": 0
 },
@@ -388,7 +404,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 78,
+"rang": 79,
 "titre": "Novice",
 "xp": 0
 },
@@ -557,7 +573,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 80,
+"rang": 81,
 "titre": "Novice",
 "xp": 0
 },
@@ -1002,7 +1018,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 79,
+"rang": 80,
 "titre": "Novice",
 "xp": 0
 },
@@ -1058,7 +1074,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 86,
+"rang": 87,
 "titre": "Novice",
 "xp": 0
 },
@@ -1074,7 +1090,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 81,
+"rang": 82,
 "titre": "Novice",
 "xp": 0
 },
@@ -1193,7 +1209,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 85,
+"rang": 86,
 "titre": "Novice",
 "xp": 0
 },
@@ -1465,7 +1481,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 82,
+"rang": 83,
 "titre": "Novice",
 "xp": 0
 },
@@ -1873,7 +1889,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 83,
+"rang": 84,
 "titre": "Novice",
 "xp": 0
 },
@@ -1889,7 +1905,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 84,
+"rang": 85,
 "titre": "Novice",
 "xp": 0
 },
@@ -1926,7 +1942,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 74,
+"rang": 75,
 "titre": "Novice",
 "xp": 0
 },
@@ -1971,7 +1987,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 77,
+"rang": 78,
 "titre": "Novice",
 "xp": 0
 },
@@ -2023,7 +2039,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 76,
+"rang": 77,
 "titre": "Novice",
 "xp": 0
 },
