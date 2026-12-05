@@ -16,7 +16,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 74,
+"rang": 75,
 "titre": "Novice",
 "xp": 0
 },
@@ -72,7 +72,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 70,
+"rang": 71,
 "titre": "Novice",
 "xp": 0
 },
@@ -188,7 +188,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 65,
+"rang": 66,
 "titre": "Novice",
 "xp": 0
 },
@@ -316,7 +316,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 76,
+"rang": 77,
 "titre": "Novice",
 "xp": 0
 },
@@ -404,7 +404,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 79,
+"rang": 80,
 "titre": "Novice",
 "xp": 0
 },
@@ -573,7 +573,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 81,
+"rang": 83,
 "titre": "Novice",
 "xp": 0
 },
@@ -842,7 +842,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 71,
+"rang": 72,
 "titre": "Novice",
 "xp": 0
 },
@@ -908,6 +908,9 @@
 "fini": false
 },
 "vu": "2026-11-04"
+},
+"jntas": {
+"nom": "jntas"
 },
 "josef_aime_mange": {
 "grade": "VIP",
@@ -1002,7 +1005,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 67,
+"rang": 68,
 "titre": "Novice",
 "xp": 0
 },
@@ -1018,7 +1021,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 80,
+"rang": 82,
 "titre": "Novice",
 "xp": 0
 },
@@ -1074,7 +1077,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 87,
+"rang": 89,
 "titre": "Novice",
 "xp": 0
 },
@@ -1090,7 +1093,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 82,
+"rang": 84,
 "titre": "Novice",
 "xp": 0
 },
@@ -1126,7 +1129,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 72,
+"rang": 73,
 "titre": "Novice",
 "xp": 0
 },
@@ -1142,7 +1145,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 69,
+"rang": 70,
 "titre": "Novice",
 "xp": 0
 },
@@ -1158,7 +1161,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 66,
+"rang": 67,
 "titre": "Novice",
 "xp": 0
 },
@@ -1209,7 +1212,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 86,
+"rang": 88,
 "titre": "Novice",
 "xp": 0
 },
@@ -1481,7 +1484,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 83,
+"rang": 85,
 "titre": "Novice",
 "xp": 0
 },
@@ -1889,7 +1892,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 84,
+"rang": 86,
 "titre": "Novice",
 "xp": 0
 },
@@ -1905,7 +1908,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 85,
+"rang": 87,
 "titre": "Novice",
 "xp": 0
 },
@@ -1915,6 +1918,22 @@
 "fini": false
 },
 "vu": "2026-11-04"
+},
+"theard4": {
+"niveau": {
+"dans": 0,
+"niveau": 1,
+"pour": 100,
+"rang": 81,
+"titre": "Novice",
+"xp": 0
+},
+"nom": "Theard4",
+"passeport": {
+"etapes": 0,
+"fini": false
+},
+"vu": "2026-12-05"
 },
 "thegoatex": {
 "nom": "TheGoatex",
@@ -1942,7 +1961,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 75,
+"rang": 76,
 "titre": "Novice",
 "xp": 0
 },
@@ -1987,7 +2006,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 78,
+"rang": 79,
 "titre": "Novice",
 "xp": 0
 },
@@ -2019,7 +2038,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 68,
+"rang": 69,
 "titre": "Novice",
 "xp": 0
 },
@@ -2039,7 +2058,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 77,
+"rang": 78,
 "titre": "Novice",
 "xp": 0
 },
@@ -2087,6 +2106,22 @@
 "xbebertx": {
 "nom": "xBEBERTx",
 "vu": "2026-10-05"
+},
+"y0ssefz": {
+"niveau": {
+"dans": 2,
+"niveau": 1,
+"pour": 100,
+"rang": 65,
+"titre": "Novice",
+"xp": 2
+},
+"nom": "y0ssefz",
+"passeport": {
+"etapes": 0,
+"fini": false
+},
+"vu": "2026-12-05"
 },
 "zdervert42": {
 "niveau": {
@@ -2145,7 +2180,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 73,
+"rang": 74,
 "titre": "Novice",
 "xp": 0
 },
