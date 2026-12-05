@@ -148,6 +148,10 @@
       "valeur": 5988
      },
      {
+      "nom": "eluale",
+      "valeur": 6687
+     },
+     {
       "nom": "ScrYn0",
       "valeur": 6802
      },
@@ -324,6 +328,10 @@
   {
    "nom": "NeiKoTV",
    "valeur": 39401
+  },
+  {
+   "nom": "eluale",
+   "valeur": 48400
   }
  ],
  "cachecache": {
@@ -513,6 +521,12 @@
    "titre": "Novice"
   },
   {
+   "nom": "eluale",
+   "valeur": 3,
+   "xp": 336,
+   "titre": "Novice"
+  },
+  {
    "nom": "QtnRBT",
    "valeur": 3,
    "xp": 320,
@@ -522,12 +536,6 @@
    "nom": "thimote0270",
    "valeur": 3,
    "xp": 250,
-   "titre": "Novice"
-  },
-  {
-   "nom": ".RangerNoah2508",
-   "valeur": 2,
-   "xp": 110,
    "titre": "Novice"
   }
  ],
@@ -554,5 +562,5 @@
    }
   ]
  },
- "maj": "2026-12-04T18:07"
+ "maj": "2026-12-05T03:07"
 }
