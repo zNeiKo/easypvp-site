@@ -1352,12 +1352,12 @@
 }
 ],
 "niveau": {
-"dans": 34,
+"dans": 38,
 "niveau": 14,
 "pour": 425,
 "rang": 1,
 "titre": "Apprenti",
-"xp": 3284
+"xp": 3288
 },
 "nom": "NeiKoTV",
 "passeport": {
@@ -1390,7 +1390,7 @@
 },
 "record": 14
 },
-"vu": "2026-11-27"
+"vu": "2026-12-05"
 },
 "ninjabowlmc": {
 "entrainement": [
