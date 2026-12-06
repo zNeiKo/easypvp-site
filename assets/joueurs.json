@@ -1093,7 +1093,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 92,
+"rang": 93,
 "titre": "Novice",
 "xp": 0
 },
@@ -1228,7 +1228,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 91,
+"rang": 92,
 "titre": "Novice",
 "xp": 0
 },
@@ -1940,7 +1940,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 89,
+"rang": 90,
 "titre": "Novice",
 "xp": 0
 },
@@ -1956,7 +1956,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 90,
+"rang": 91,
 "titre": "Novice",
 "xp": 0
 },
@@ -2003,6 +2003,22 @@
 },
 "nom": "thimote0270",
 "vu": "2026-10-18"
+},
+"ti_roux": {
+"niveau": {
+"dans": 0,
+"niveau": 1,
+"pour": 100,
+"rang": 89,
+"titre": "Novice",
+"xp": 0
+},
+"nom": "Ti_Roux",
+"passeport": {
+"etapes": 0,
+"fini": false
+},
+"vu": "2026-12-06"
 },
 "tobirama1800": {
 "niveau": {
