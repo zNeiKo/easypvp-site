@@ -70,7 +70,7 @@
   {
    "nom": "NeiKoTV",
    "ile": "neiko",
-   "valeur": 10363
+   "valeur": 10364
   },
   {
    "nom": "EP_ByBy",
@@ -342,12 +342,16 @@
  "cachecache": {
   "points": [
    {
+    "nom": "NeiKoTV",
+    "valeur": 60
+   },
+   {
     "nom": "EP_ByBy",
     "valeur": 35
    },
    {
-    "nom": "NeiKoTV",
-    "valeur": 33
+    "nom": "ByByV2",
+    "valeur": 26
    },
    {
     "nom": "QtnRBT",
@@ -359,6 +363,10 @@
    }
   ],
   "chercheurs": [
+   {
+    "nom": "ByByV2",
+    "valeur": 1
+   },
    {
     "nom": "NeiKoTV",
     "valeur": 1
@@ -381,6 +389,10 @@
    },
    {
     "nom": "NeiKoTV",
+    "valeur": 2
+   },
+   {
+    "nom": "ByByV2",
     "valeur": 1
    },
    {
@@ -455,6 +467,10 @@
     "valeur": 2
    },
    {
+    "nom": "ByByV2",
+    "valeur": 1
+   },
+   {
     "nom": "EP_ByBy",
     "valeur": 1
    }
@@ -465,6 +481,10 @@
     "valeur": 10
    },
    {
+    "nom": "ByByV2",
+    "valeur": 5
+   },
+   {
     "nom": "EP_ByBy",
     "valeur": 5
    },
@@ -473,7 +493,12 @@
     "valeur": 3
    }
   ],
-  "rush_victoires": [],
+  "rush_victoires": [
+   {
+    "nom": "NeiKoTV",
+    "valeur": 1
+   }
+  ],
   "rush_finales": [],
   "rush_lits": [
    {
@@ -486,7 +511,7 @@
   {
    "nom": "NeiKoTV",
    "valeur": 14,
-   "xp": 3386,
+   "xp": 3511,
    "titre": "Apprenti"
   },
   {
@@ -567,5 +592,5 @@
    }
   ]
  },
- "maj": "2026-12-05T16:07"
+ "maj": "2026-12-06T16:07"
 }

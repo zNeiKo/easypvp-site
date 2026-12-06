@@ -56,7 +56,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 33,
+"rang": 34,
 "titre": "Novice",
 "xp": 6
 },
@@ -140,7 +140,7 @@
 "dans": 8,
 "niveau": 1,
 "pour": 100,
-"rang": 24,
+"rang": 25,
 "titre": "Novice",
 "xp": 8
 },
@@ -156,7 +156,7 @@
 "dans": 20,
 "niveau": 1,
 "pour": 100,
-"rang": 17,
+"rang": 18,
 "titre": "Novice",
 "xp": 20
 },
@@ -224,7 +224,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 26,
+"rang": 27,
 "titre": "Novice",
 "xp": 6
 },
@@ -256,20 +256,42 @@
 "vu": "2026-11-28"
 },
 "bybyv2": {
+"cachecache": {
+"parties": 1,
+"points": 26,
+"survies": 0,
+"trouves": 1,
+"victoires": 1
+},
 "niveau": {
-"dans": 4,
+"dans": 97,
 "niveau": 1,
 "pour": 100,
-"rang": 34,
+"rang": 12,
 "titre": "Novice",
-"xp": 4
+"xp": 97
 },
 "nom": "ByByV2",
 "passeport": {
 "etapes": 0,
 "fini": false
 },
-"vu": "2026-11-17"
+"rush": {
+"hika": {
+"kills": 3,
+"parties": 1,
+"points": 5,
+"victoires": 1
+},
+"rush": {
+"finales": 0,
+"kills": 6,
+"lits": 0,
+"parties": 1,
+"victoires": 0
+}
+},
+"vu": "2026-12-06"
 },
 "c0y0tt": {
 "niveau": {
@@ -300,7 +322,7 @@
 "dans": 72,
 "niveau": 1,
 "pour": 100,
-"rang": 12,
+"rang": 13,
 "titre": "Novice",
 "xp": 72
 },
@@ -388,7 +410,7 @@
 "dans": 10,
 "niveau": 1,
 "pour": 100,
-"rang": 22,
+"rang": 23,
 "titre": "Novice",
 "xp": 10
 },
@@ -713,7 +735,7 @@
 "dans": 12,
 "niveau": 1,
 "pour": 100,
-"rang": 19,
+"rang": 20,
 "titre": "Novice",
 "xp": 12
 },
@@ -762,7 +784,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 32,
+"rang": 33,
 "titre": "Novice",
 "xp": 6
 },
@@ -779,7 +801,7 @@
 "dans": 12,
 "niveau": 1,
 "pour": 100,
-"rang": 20,
+"rang": 21,
 "titre": "Novice",
 "xp": 12
 },
@@ -842,7 +864,7 @@
 "dans": 49,
 "niveau": 1,
 "pour": 100,
-"rang": 14,
+"rang": 15,
 "titre": "Novice",
 "xp": 49
 },
@@ -878,7 +900,7 @@
 "dans": 36,
 "niveau": 1,
 "pour": 100,
-"rang": 16,
+"rang": 17,
 "titre": "Novice",
 "xp": 36
 },
@@ -950,7 +972,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 30,
+"rang": 31,
 "titre": "Novice",
 "xp": 6
 },
@@ -962,7 +984,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 27,
+"rang": 28,
 "titre": "Novice",
 "xp": 6
 },
@@ -982,7 +1004,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 29,
+"rang": 30,
 "titre": "Novice",
 "xp": 6
 },
@@ -1145,7 +1167,7 @@
 "dans": 11,
 "niveau": 1,
 "pour": 100,
-"rang": 21,
+"rang": 22,
 "titre": "Novice",
 "xp": 11
 },
@@ -1209,7 +1231,7 @@
 "dans": 10,
 "niveau": 1,
 "pour": 100,
-"rang": 23,
+"rang": 24,
 "titre": "Novice",
 "xp": 10
 },
@@ -1269,11 +1291,11 @@
 },
 "neikotv": {
 "cachecache": {
-"parties": 2,
-"points": 33,
+"parties": 3,
+"points": 60,
 "survies": 0,
 "trouves": 1,
-"victoires": 1
+"victoires": 2
 },
 "dropper": [
 {
@@ -1377,7 +1399,7 @@
 "ile": {
 "nom": "neiko",
 "rang": 1,
-"valeur": 10363
+"valeur": 10364
 },
 "maps": [
 {
@@ -1387,12 +1409,12 @@
 }
 ],
 "niveau": {
-"dans": 136,
+"dans": 261,
 "niveau": 14,
 "pour": 425,
 "rang": 1,
 "titre": "Apprenti",
-"xp": 3386
+"xp": 3511
 },
 "nom": "NeiKoTV",
 "passeport": {
@@ -1402,16 +1424,16 @@
 "rush": {
 "hika": {
 "kills": 2,
-"parties": 5,
+"parties": 6,
 "points": 3,
 "victoires": 0
 },
 "rush": {
 "finales": 0,
-"kills": 0,
+"kills": 1,
 "lits": 2,
-"parties": 3,
-"victoires": 0
+"parties": 4,
+"victoires": 1
 }
 },
 "uhc": {
@@ -1425,7 +1447,7 @@
 },
 "record": 14
 },
-"vu": "2026-12-05"
+"vu": "2026-12-06"
 },
 "ninjabowlmc": {
 "entrainement": [
@@ -1460,7 +1482,7 @@
 "dans": 8,
 "niveau": 1,
 "pour": 100,
-"rang": 25,
+"rang": 26,
 "titre": "Novice",
 "xp": 8
 },
@@ -1611,7 +1633,7 @@
 "dans": 71,
 "niveau": 1,
 "pour": 100,
-"rang": 13,
+"rang": 14,
 "titre": "Novice",
 "xp": 71
 },
@@ -1651,7 +1673,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 28,
+"rang": 29,
 "titre": "Novice",
 "xp": 6
 },
@@ -1789,7 +1811,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 31,
+"rang": 32,
 "titre": "Novice",
 "xp": 6
 },
@@ -2208,7 +2230,7 @@
 "dans": 14,
 "niveau": 1,
 "pour": 100,
-"rang": 18,
+"rang": 19,
 "titre": "Novice",
 "xp": 14
 },
@@ -2244,7 +2266,7 @@
 "dans": 48,
 "niveau": 1,
 "pour": 100,
-"rang": 15,
+"rang": 16,
 "titre": "Novice",
 "xp": 48
 },
