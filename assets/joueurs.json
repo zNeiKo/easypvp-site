@@ -204,7 +204,7 @@
 "dans": 10,
 "niveau": 2,
 "pour": 125,
-"rang": 11,
+"rang": 12,
 "titre": "Novice",
 "xp": 110
 },
@@ -264,12 +264,12 @@
 "victoires": 1
 },
 "niveau": {
-"dans": 97,
-"niveau": 1,
-"pour": 100,
-"rang": 12,
+"dans": 45,
+"niveau": 2,
+"pour": 125,
+"rang": 11,
 "titre": "Novice",
-"xp": 97
+"xp": 145
 },
 "nom": "ByByV2",
 "passeport": {
@@ -1409,12 +1409,12 @@
 }
 ],
 "niveau": {
-"dans": 261,
+"dans": 353,
 "niveau": 14,
 "pour": 425,
 "rang": 1,
 "titre": "Apprenti",
-"xp": 3511
+"xp": 3603
 },
 "nom": "NeiKoTV",
 "passeport": {
