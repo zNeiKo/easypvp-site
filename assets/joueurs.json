@@ -16,7 +16,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 83,
+"rang": 84,
 "titre": "Novice",
 "xp": 0
 },
@@ -72,7 +72,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 78,
+"rang": 79,
 "titre": "Novice",
 "xp": 0
 },
@@ -354,7 +354,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 85,
+"rang": 86,
 "titre": "Novice",
 "xp": 0
 },
@@ -396,6 +396,22 @@
 "fini": false
 },
 "vu": "2026-11-28"
+},
+"dariuserreur": {
+"niveau": {
+"dans": 0,
+"niveau": 1,
+"pour": 100,
+"rang": 78,
+"titre": "Novice",
+"xp": 0
+},
+"nom": "dariusERREUR",
+"passeport": {
+"etapes": 0,
+"fini": false
+},
+"vu": "2026-12-10"
 },
 "darkdragon478": {
 "nom": "darkdragon478",
@@ -442,7 +458,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 80,
+"rang": 81,
 "titre": "Novice",
 "xp": 0
 },
@@ -458,7 +474,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 88,
+"rang": 89,
 "titre": "Novice",
 "xp": 0
 },
@@ -627,7 +643,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 91,
+"rang": 92,
 "titre": "Novice",
 "xp": 0
 },
@@ -912,7 +928,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 79,
+"rang": 80,
 "titre": "Novice",
 "xp": 0
 },
@@ -1107,7 +1123,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 90,
+"rang": 91,
 "titre": "Novice",
 "xp": 0
 },
@@ -1163,7 +1179,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 98,
+"rang": 99,
 "titre": "Novice",
 "xp": 0
 },
@@ -1179,7 +1195,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 92,
+"rang": 93,
 "titre": "Novice",
 "xp": 0
 },
@@ -1215,7 +1231,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 81,
+"rang": 82,
 "titre": "Novice",
 "xp": 0
 },
@@ -1298,7 +1314,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 97,
+"rang": 98,
 "titre": "Novice",
 "xp": 0
 },
@@ -1602,7 +1618,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 93,
+"rang": 94,
 "titre": "Novice",
 "xp": 0
 },
@@ -2026,7 +2042,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 95,
+"rang": 96,
 "titre": "Novice",
 "xp": 0
 },
@@ -2042,7 +2058,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 96,
+"rang": 97,
 "titre": "Novice",
 "xp": 0
 },
@@ -2058,7 +2074,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 89,
+"rang": 90,
 "titre": "Novice",
 "xp": 0
 },
@@ -2095,7 +2111,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 94,
+"rang": 95,
 "titre": "Novice",
 "xp": 0
 },
@@ -2111,7 +2127,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 84,
+"rang": 85,
 "titre": "Novice",
 "xp": 0
 },
@@ -2156,7 +2172,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 87,
+"rang": 88,
 "titre": "Novice",
 "xp": 0
 },
@@ -2208,7 +2224,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 86,
+"rang": 87,
 "titre": "Novice",
 "xp": 0
 },
@@ -2353,7 +2369,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 82,
+"rang": 83,
 "titre": "Novice",
 "xp": 0
 },
