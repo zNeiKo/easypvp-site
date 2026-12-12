@@ -42,10 +42,58 @@
   }
  ],
  "practice": {
-  "kits": [],
+  "kits": [
+   {
+    "kit": "Archer",
+    "top": [
+     {
+      "nom": "zeuxxxxxx",
+      "valeur": 1015
+     },
+     {
+      "nom": "yenear",
+      "valeur": 985
+     }
+    ]
+   },
+   {
+    "kit": "Iron",
+    "top": [
+     {
+      "nom": "yenear",
+      "valeur": 1023
+     },
+     {
+      "nom": "zeuxxxxxx",
+      "valeur": 977
+     }
+    ]
+   },
+   {
+    "kit": "UHC",
+    "top": [
+     {
+      "nom": "yenear",
+      "valeur": 1005
+     },
+     {
+      "nom": "zeuxxxxxx",
+      "valeur": 995
+     }
+    ]
+   }
+  ],
   "victoires": [
    {
     "nom": "frelons_",
+    "valeur": 2
+   },
+   {
+    "nom": "yenear",
+    "valeur": 2
+   },
+   {
+    "nom": "zeuxxxxxx",
     "valeur": 2
    },
    {
@@ -592,5 +640,5 @@
    }
   ]
  },
- "maj": "2026-12-12T12:07"
+ "maj": "2026-12-12T16:07"
 }
