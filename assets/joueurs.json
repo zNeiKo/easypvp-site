@@ -474,7 +474,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 93,
+"rang": 94,
 "titre": "Novice",
 "xp": 0
 },
@@ -643,7 +643,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 96,
+"rang": 97,
 "titre": "Novice",
 "xp": 0
 },
@@ -1139,7 +1139,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 95,
+"rang": 96,
 "titre": "Novice",
 "xp": 0
 },
@@ -1195,7 +1195,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 103,
+"rang": 104,
 "titre": "Novice",
 "xp": 0
 },
@@ -1211,7 +1211,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 97,
+"rang": 98,
 "titre": "Novice",
 "xp": 0
 },
@@ -1317,6 +1317,22 @@
 "mistblue_": {
 "nom": "mistblue_"
 },
+"mo0n0cycl3": {
+"niveau": {
+"dans": 0,
+"niveau": 1,
+"pour": 100,
+"rang": 93,
+"titre": "Novice",
+"xp": 0
+},
+"nom": "Mo0n0CyCL3",
+"passeport": {
+"etapes": 0,
+"fini": false
+},
+"vu": "2026-12-12"
+},
 "modxyor": {
 "nom": "Modxyor",
 "vu": "2026-10-10"
@@ -1330,7 +1346,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 102,
+"rang": 103,
 "titre": "Novice",
 "xp": 0
 },
@@ -1634,7 +1650,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 98,
+"rang": 99,
 "titre": "Novice",
 "xp": 0
 },
@@ -2090,7 +2106,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 100,
+"rang": 101,
 "titre": "Novice",
 "xp": 0
 },
@@ -2106,7 +2122,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 101,
+"rang": 102,
 "titre": "Novice",
 "xp": 0
 },
@@ -2122,7 +2138,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 94,
+"rang": 95,
 "titre": "Novice",
 "xp": 0
 },
@@ -2159,7 +2175,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 99,
+"rang": 100,
 "titre": "Novice",
 "xp": 0
 },
