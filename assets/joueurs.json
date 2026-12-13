@@ -526,7 +526,7 @@
 "dans": 111,
 "niveau": 3,
 "pour": 150,
-"rang": 8,
+"rang": 9,
 "titre": "Novice",
 "xp": 336
 },
@@ -1774,7 +1774,7 @@
 "dans": 95,
 "niveau": 3,
 "pour": 150,
-"rang": 9,
+"rang": 10,
 "titre": "Novice",
 "xp": 320
 },
@@ -2401,12 +2401,12 @@
 },
 "xg300shader": {
 "niveau": {
-"dans": 68,
-"niveau": 3,
-"pour": 150,
-"rang": 10,
+"dans": 31,
+"niveau": 4,
+"pour": 175,
+"rang": 8,
 "titre": "Novice",
-"xp": 293
+"xp": 406
 },
 "nom": "xg300Shader",
 "passeport": {

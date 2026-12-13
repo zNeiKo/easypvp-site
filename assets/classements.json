@@ -615,6 +615,12 @@
    "titre": "Novice"
   },
   {
+   "nom": "xg300Shader",
+   "valeur": 4,
+   "xp": 406,
+   "titre": "Novice"
+  },
+  {
    "nom": "eluale",
    "valeur": 3,
    "xp": 336,
@@ -624,12 +630,6 @@
    "nom": "QtnRBT",
    "valeur": 3,
    "xp": 320,
-   "titre": "Novice"
-  },
-  {
-   "nom": "xg300Shader",
-   "valeur": 3,
-   "xp": 293,
    "titre": "Novice"
   }
  ],
@@ -656,5 +656,5 @@
    }
   ]
  },
- "maj": "2026-12-13T22:07"
+ "maj": "2026-12-13T23:07"
 }
