@@ -220,7 +220,7 @@
 "dans": 10,
 "niveau": 2,
 "pour": 125,
-"rang": 14,
+"rang": 15,
 "titre": "Novice",
 "xp": 110
 },
@@ -283,7 +283,7 @@
 "dans": 45,
 "niveau": 2,
 "pour": 125,
-"rang": 11,
+"rang": 12,
 "titre": "Novice",
 "xp": 145
 },
@@ -338,7 +338,7 @@
 "dans": 72,
 "niveau": 1,
 "pour": 100,
-"rang": 17,
+"rang": 18,
 "titre": "Novice",
 "xp": 72
 },
@@ -928,7 +928,7 @@
 "dans": 49,
 "niveau": 1,
 "pour": 100,
-"rang": 19,
+"rang": 20,
 "titre": "Novice",
 "xp": 49
 },
@@ -964,7 +964,7 @@
 "dans": 36,
 "niveau": 1,
 "pour": 100,
-"rang": 21,
+"rang": 22,
 "titre": "Novice",
 "xp": 36
 },
@@ -1237,7 +1237,7 @@
 "dans": 91,
 "niveau": 1,
 "pour": 100,
-"rang": 15,
+"rang": 16,
 "titre": "Novice",
 "xp": 91
 },
@@ -1807,7 +1807,7 @@
 "dans": 71,
 "niveau": 1,
 "pour": 100,
-"rang": 18,
+"rang": 19,
 "titre": "Novice",
 "xp": 71
 },
@@ -2225,7 +2225,7 @@
 "dans": 25,
 "niveau": 3,
 "pour": 150,
-"rang": 10,
+"rang": 11,
 "titre": "Novice",
 "xp": 250
 },
@@ -2401,16 +2401,16 @@
 },
 "xg300shader": {
 "niveau": {
-"dans": 28,
-"niveau": 1,
-"pour": 100,
-"rang": 22,
+"dans": 68,
+"niveau": 3,
+"pour": 150,
+"rang": 10,
 "titre": "Novice",
-"xp": 28
+"xp": 293
 },
 "nom": "xg300Shader",
 "passeport": {
-"etapes": 0,
+"etapes": 1,
 "fini": false
 },
 "vu": "2026-12-13"
@@ -2443,7 +2443,7 @@
 "dans": 79,
 "niveau": 1,
 "pour": 100,
-"rang": 16,
+"rang": 17,
 "titre": "Novice",
 "xp": 79
 },
@@ -2459,7 +2459,7 @@
 "dans": 20,
 "niveau": 2,
 "pour": 125,
-"rang": 13,
+"rang": 14,
 "titre": "Novice",
 "xp": 120
 },
@@ -2556,7 +2556,7 @@
 "dans": 48,
 "niveau": 1,
 "pour": 100,
-"rang": 20,
+"rang": 21,
 "titre": "Novice",
 "xp": 48
 },
@@ -2572,7 +2572,7 @@
 "dans": 20,
 "niveau": 2,
 "pour": 125,
-"rang": 12,
+"rang": 13,
 "titre": "Novice",
 "xp": 120
 },
