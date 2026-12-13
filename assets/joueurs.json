@@ -16,7 +16,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 92,
+"rang": 93,
 "titre": "Novice",
 "xp": 0
 },
@@ -37,7 +37,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 73,
+"rang": 74,
 "titre": "Novice",
 "xp": 2
 },
@@ -56,7 +56,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 38,
+"rang": 39,
 "titre": "Novice",
 "xp": 6
 },
@@ -72,7 +72,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 87,
+"rang": 88,
 "titre": "Novice",
 "xp": 0
 },
@@ -88,7 +88,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 54,
+"rang": 55,
 "titre": "Novice",
 "xp": 2
 },
@@ -104,7 +104,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 75,
+"rang": 76,
 "titre": "Novice",
 "xp": 2
 },
@@ -120,7 +120,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 56,
+"rang": 57,
 "titre": "Novice",
 "xp": 2
 },
@@ -136,7 +136,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 52,
+"rang": 53,
 "titre": "Novice",
 "xp": 2
 },
@@ -156,7 +156,7 @@
 "dans": 8,
 "niveau": 1,
 "pour": 100,
-"rang": 28,
+"rang": 29,
 "titre": "Novice",
 "xp": 8
 },
@@ -172,7 +172,7 @@
 "dans": 20,
 "niveau": 1,
 "pour": 100,
-"rang": 21,
+"rang": 22,
 "titre": "Novice",
 "xp": 20
 },
@@ -188,7 +188,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 51,
+"rang": 52,
 "titre": "Novice",
 "xp": 2
 },
@@ -204,7 +204,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 80,
+"rang": 81,
 "titre": "Novice",
 "xp": 0
 },
@@ -240,7 +240,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 30,
+"rang": 31,
 "titre": "Novice",
 "xp": 6
 },
@@ -260,7 +260,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 58,
+"rang": 59,
 "titre": "Novice",
 "xp": 2
 },
@@ -314,7 +314,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 44,
+"rang": 45,
 "titre": "Novice",
 "xp": 4
 },
@@ -338,7 +338,7 @@
 "dans": 72,
 "niveau": 1,
 "pour": 100,
-"rang": 16,
+"rang": 17,
 "titre": "Novice",
 "xp": 72
 },
@@ -354,7 +354,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 94,
+"rang": 95,
 "titre": "Novice",
 "xp": 0
 },
@@ -370,7 +370,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 61,
+"rang": 62,
 "titre": "Novice",
 "xp": 2
 },
@@ -386,7 +386,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 62,
+"rang": 63,
 "titre": "Novice",
 "xp": 2
 },
@@ -402,7 +402,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 86,
+"rang": 87,
 "titre": "Novice",
 "xp": 0
 },
@@ -422,7 +422,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 50,
+"rang": 51,
 "titre": "Novice",
 "xp": 4
 },
@@ -442,7 +442,7 @@
 "dans": 10,
 "niveau": 1,
 "pour": 100,
-"rang": 26,
+"rang": 27,
 "titre": "Novice",
 "xp": 10
 },
@@ -458,7 +458,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 89,
+"rang": 90,
 "titre": "Novice",
 "xp": 0
 },
@@ -474,7 +474,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 98,
+"rang": 99,
 "titre": "Novice",
 "xp": 0
 },
@@ -494,8 +494,8 @@
 {
 "id": "jungle",
 "nom": "Temple de la jungle",
-"rang": 4,
-"sur": 7,
+"rang": 5,
+"sur": 8,
 "temps": 6687
 }
 ],
@@ -643,7 +643,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 101,
+"rang": 102,
 "titre": "Novice",
 "xp": 0
 },
@@ -659,7 +659,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 71,
+"rang": 72,
 "titre": "Novice",
 "xp": 2
 },
@@ -675,7 +675,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 59,
+"rang": 60,
 "titre": "Novice",
 "xp": 2
 },
@@ -691,7 +691,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 57,
+"rang": 58,
 "titre": "Novice",
 "xp": 2
 },
@@ -707,7 +707,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 47,
+"rang": 48,
 "titre": "Novice",
 "xp": 4
 },
@@ -727,7 +727,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 48,
+"rang": 49,
 "titre": "Novice",
 "xp": 4
 },
@@ -783,7 +783,7 @@
 "dans": 12,
 "niveau": 1,
 "pour": 100,
-"rang": 23,
+"rang": 24,
 "titre": "Novice",
 "xp": 12
 },
@@ -799,7 +799,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 39,
+"rang": 40,
 "titre": "Novice",
 "xp": 4
 },
@@ -816,7 +816,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 66,
+"rang": 67,
 "titre": "Novice",
 "xp": 2
 },
@@ -832,7 +832,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 37,
+"rang": 38,
 "titre": "Novice",
 "xp": 6
 },
@@ -849,7 +849,7 @@
 "dans": 12,
 "niveau": 1,
 "pour": 100,
-"rang": 24,
+"rang": 25,
 "titre": "Novice",
 "xp": 12
 },
@@ -869,7 +869,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 60,
+"rang": 61,
 "titre": "Novice",
 "xp": 2
 },
@@ -885,7 +885,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 32,
+"rang": 33,
 "titre": "Novice",
 "xp": 6
 },
@@ -905,8 +905,8 @@
 {
 "id": "jungle",
 "nom": "Temple de la jungle",
-"rang": 7,
-"sur": 7,
+"rang": 8,
+"sur": 8,
 "temps": 9299
 },
 {
@@ -928,7 +928,7 @@
 "dans": 49,
 "niveau": 1,
 "pour": 100,
-"rang": 18,
+"rang": 19,
 "titre": "Novice",
 "xp": 49
 },
@@ -944,7 +944,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 88,
+"rang": 89,
 "titre": "Novice",
 "xp": 0
 },
@@ -964,7 +964,7 @@
 "dans": 36,
 "niveau": 1,
 "pour": 100,
-"rang": 20,
+"rang": 21,
 "titre": "Novice",
 "xp": 36
 },
@@ -980,7 +980,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 85,
+"rang": 86,
 "titre": "Novice",
 "xp": 0
 },
@@ -996,7 +996,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 42,
+"rang": 43,
 "titre": "Novice",
 "xp": 4
 },
@@ -1016,7 +1016,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 67,
+"rang": 68,
 "titre": "Novice",
 "xp": 2
 },
@@ -1036,7 +1036,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 35,
+"rang": 36,
 "titre": "Novice",
 "xp": 6
 },
@@ -1048,7 +1048,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 31,
+"rang": 32,
 "titre": "Novice",
 "xp": 6
 },
@@ -1068,7 +1068,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 34,
+"rang": 35,
 "titre": "Novice",
 "xp": 6
 },
@@ -1088,7 +1088,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 46,
+"rang": 47,
 "titre": "Novice",
 "xp": 4
 },
@@ -1120,7 +1120,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 79,
+"rang": 80,
 "titre": "Novice",
 "xp": 2
 },
@@ -1139,7 +1139,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 82,
+"rang": 83,
 "titre": "Novice",
 "xp": 0
 },
@@ -1155,7 +1155,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 100,
+"rang": 101,
 "titre": "Novice",
 "xp": 0
 },
@@ -1175,7 +1175,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 43,
+"rang": 44,
 "titre": "Novice",
 "xp": 4
 },
@@ -1191,7 +1191,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 72,
+"rang": 73,
 "titre": "Novice",
 "xp": 2
 },
@@ -1202,6 +1202,52 @@
 },
 "vu": "2026-11-05"
 },
+"louanfr2015": {
+"dropper": [
+{
+"id": "glacier",
+"nom": "Glacier",
+"rang": 1,
+"sur": 3,
+"temps": 5687
+},
+{
+"id": "jungle",
+"nom": "Temple de la jungle",
+"rang": 1,
+"sur": 8,
+"temps": 5581
+},
+{
+"id": "desert",
+"nom": "Pyramide",
+"rang": 1,
+"sur": 3,
+"temps": 5637
+},
+{
+"id": "bibliotheque",
+"nom": "Bibliothèque",
+"rang": 1,
+"sur": 6,
+"temps": 5550
+}
+],
+"niveau": {
+"dans": 91,
+"niveau": 1,
+"pour": 100,
+"rang": 15,
+"titre": "Novice",
+"xp": 91
+},
+"nom": "LouanFr2015",
+"passeport": {
+"etapes": 1,
+"fini": false
+},
+"vu": "2026-12-13"
+},
 "luckybro49": {
 "nom": "luckybro49",
 "vu": "2026-10-07"
@@ -1211,7 +1257,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 108,
+"rang": 109,
 "titre": "Novice",
 "xp": 0
 },
@@ -1227,7 +1273,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 102,
+"rang": 103,
 "titre": "Novice",
 "xp": 0
 },
@@ -1247,7 +1293,7 @@
 "dans": 11,
 "niveau": 1,
 "pour": 100,
-"rang": 25,
+"rang": 26,
 "titre": "Novice",
 "xp": 11
 },
@@ -1263,7 +1309,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 90,
+"rang": 91,
 "titre": "Novice",
 "xp": 0
 },
@@ -1279,7 +1325,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 84,
+"rang": 85,
 "titre": "Novice",
 "xp": 0
 },
@@ -1295,7 +1341,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 81,
+"rang": 82,
 "titre": "Novice",
 "xp": 0
 },
@@ -1311,7 +1357,7 @@
 "dans": 10,
 "niveau": 1,
 "pour": 100,
-"rang": 27,
+"rang": 28,
 "titre": "Novice",
 "xp": 10
 },
@@ -1338,7 +1384,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 97,
+"rang": 98,
 "titre": "Novice",
 "xp": 0
 },
@@ -1362,7 +1408,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 107,
+"rang": 108,
 "titre": "Novice",
 "xp": 0
 },
@@ -1378,7 +1424,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 65,
+"rang": 66,
 "titre": "Novice",
 "xp": 2
 },
@@ -1411,29 +1457,29 @@
 {
 "id": "glacier",
 "nom": "Glacier",
-"rang": 1,
-"sur": 2,
+"rang": 2,
+"sur": 3,
 "temps": 5774
 },
 {
 "id": "jungle",
 "nom": "Temple de la jungle",
-"rang": 2,
-"sur": 7,
+"rang": 3,
+"sur": 8,
 "temps": 5747
 },
 {
 "id": "desert",
 "nom": "Pyramide",
-"rang": 1,
-"sur": 2,
+"rang": 2,
+"sur": 3,
 "temps": 5788
 },
 {
 "id": "bibliotheque",
 "nom": "Bibliothèque",
-"rang": 1,
-"sur": 5,
+"rang": 2,
+"sur": 6,
 "temps": 5687
 },
 {
@@ -1578,7 +1624,7 @@
 "dans": 8,
 "niveau": 1,
 "pour": 100,
-"rang": 29,
+"rang": 30,
 "titre": "Novice",
 "xp": 8
 },
@@ -1598,7 +1644,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 41,
+"rang": 42,
 "titre": "Novice",
 "xp": 4
 },
@@ -1614,7 +1660,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 70,
+"rang": 71,
 "titre": "Novice",
 "xp": 2
 },
@@ -1630,7 +1676,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 76,
+"rang": 77,
 "titre": "Novice",
 "xp": 2
 },
@@ -1646,7 +1692,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 55,
+"rang": 56,
 "titre": "Novice",
 "xp": 2
 },
@@ -1666,7 +1712,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 103,
+"rang": 104,
 "titre": "Novice",
 "xp": 0
 },
@@ -1682,7 +1728,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 45,
+"rang": 46,
 "titre": "Novice",
 "xp": 4
 },
@@ -1705,15 +1751,15 @@
 {
 "id": "jungle",
 "nom": "Temple de la jungle",
-"rang": 6,
-"sur": 7,
+"rang": 7,
+"sur": 8,
 "temps": 7570
 },
 {
 "id": "bibliotheque",
 "nom": "Bibliothèque",
-"rang": 3,
-"sur": 5,
+"rang": 4,
+"sur": 6,
 "temps": 5974
 },
 {
@@ -1761,7 +1807,7 @@
 "dans": 71,
 "niveau": 1,
 "pour": 100,
-"rang": 17,
+"rang": 18,
 "titre": "Novice",
 "xp": 71
 },
@@ -1781,7 +1827,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 69,
+"rang": 70,
 "titre": "Novice",
 "xp": 2
 },
@@ -1801,7 +1847,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 33,
+"rang": 34,
 "titre": "Novice",
 "xp": 6
 },
@@ -1828,15 +1874,15 @@
 {
 "id": "jungle",
 "nom": "Temple de la jungle",
-"rang": 5,
-"sur": 7,
+"rang": 6,
+"sur": 8,
 "temps": 6802
 },
 {
 "id": "bibliotheque",
 "nom": "Bibliothèque",
-"rang": 5,
-"sur": 5,
+"rang": 6,
+"sur": 6,
 "temps": 13133
 },
 {
@@ -1902,7 +1948,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 77,
+"rang": 78,
 "titre": "Novice",
 "xp": 2
 },
@@ -1923,7 +1969,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 74,
+"rang": 75,
 "titre": "Novice",
 "xp": 2
 },
@@ -1939,7 +1985,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 53,
+"rang": 54,
 "titre": "Novice",
 "xp": 2
 },
@@ -1955,7 +2001,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 36,
+"rang": 37,
 "titre": "Novice",
 "xp": 6
 },
@@ -1985,7 +2031,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 64,
+"rang": 65,
 "titre": "Novice",
 "xp": 2
 },
@@ -2015,29 +2061,29 @@
 {
 "id": "glacier",
 "nom": "Glacier",
-"rang": 2,
-"sur": 2,
+"rang": 3,
+"sur": 3,
 "temps": 6182
 },
 {
 "id": "jungle",
 "nom": "Temple de la jungle",
-"rang": 3,
-"sur": 7,
+"rang": 4,
+"sur": 8,
 "temps": 5988
 },
 {
 "id": "desert",
 "nom": "Pyramide",
-"rang": 2,
-"sur": 2,
+"rang": 3,
+"sur": 3,
 "temps": 5936
 },
 {
 "id": "bibliotheque",
 "nom": "Bibliothèque",
-"rang": 4,
-"sur": 5,
+"rang": 5,
+"sur": 6,
 "temps": 6039
 },
 {
@@ -2122,7 +2168,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 105,
+"rang": 106,
 "titre": "Novice",
 "xp": 0
 },
@@ -2138,7 +2184,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 106,
+"rang": 107,
 "titre": "Novice",
 "xp": 0
 },
@@ -2154,7 +2200,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 99,
+"rang": 100,
 "titre": "Novice",
 "xp": 0
 },
@@ -2191,7 +2237,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 104,
+"rang": 105,
 "titre": "Novice",
 "xp": 0
 },
@@ -2207,7 +2253,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 93,
+"rang": 94,
 "titre": "Novice",
 "xp": 0
 },
@@ -2232,7 +2278,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 49,
+"rang": 50,
 "titre": "Novice",
 "xp": 4
 },
@@ -2252,7 +2298,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 96,
+"rang": 97,
 "titre": "Novice",
 "xp": 0
 },
@@ -2284,7 +2330,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 83,
+"rang": 84,
 "titre": "Novice",
 "xp": 0
 },
@@ -2304,7 +2350,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 95,
+"rang": 96,
 "titre": "Novice",
 "xp": 0
 },
@@ -2320,7 +2366,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 68,
+"rang": 69,
 "titre": "Novice",
 "xp": 2
 },
@@ -2358,7 +2404,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 78,
+"rang": 79,
 "titre": "Novice",
 "xp": 2
 },
@@ -2381,7 +2427,7 @@
 "dans": 79,
 "niveau": 1,
 "pour": 100,
-"rang": 15,
+"rang": 16,
 "titre": "Novice",
 "xp": 79
 },
@@ -2426,7 +2472,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 63,
+"rang": 64,
 "titre": "Novice",
 "xp": 2
 },
@@ -2442,7 +2488,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 40,
+"rang": 41,
 "titre": "Novice",
 "xp": 4
 },
@@ -2458,7 +2504,7 @@
 "dans": 14,
 "niveau": 1,
 "pour": 100,
-"rang": 22,
+"rang": 23,
 "titre": "Novice",
 "xp": 14
 },
@@ -2478,15 +2524,15 @@
 {
 "id": "jungle",
 "nom": "Temple de la jungle",
-"rang": 1,
-"sur": 7,
+"rang": 2,
+"sur": 8,
 "temps": 5685
 },
 {
 "id": "bibliotheque",
 "nom": "Bibliothèque",
-"rang": 2,
-"sur": 5,
+"rang": 3,
+"sur": 6,
 "temps": 5948
 }
 ],
@@ -2494,7 +2540,7 @@
 "dans": 48,
 "niveau": 1,
 "pour": 100,
-"rang": 19,
+"rang": 20,
 "titre": "Novice",
 "xp": 48
 },
@@ -2539,7 +2585,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 91,
+"rang": 92,
 "titre": "Novice",
 "xp": 0
 },
