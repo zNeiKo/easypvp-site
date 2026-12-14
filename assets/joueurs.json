@@ -16,7 +16,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 95,
+"rang": 96,
 "titre": "Novice",
 "xp": 0
 },
@@ -354,7 +354,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 97,
+"rang": 98,
 "titre": "Novice",
 "xp": 0
 },
@@ -433,6 +433,22 @@
 },
 "vu": "2026-11-21"
 },
+"desuperdodolucas": {
+"niveau": {
+"dans": 0,
+"niveau": 1,
+"pour": 100,
+"rang": 94,
+"titre": "Novice",
+"xp": 0
+},
+"nom": "desuperdodolucas",
+"passeport": {
+"etapes": 0,
+"fini": false
+},
+"vu": "2026-12-14"
+},
 "diamantred": {
 "nom": "DiamantRed",
 "vu": "2026-10-09"
@@ -474,7 +490,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 101,
+"rang": 102,
 "titre": "Novice",
 "xp": 0
 },
@@ -643,7 +659,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 104,
+"rang": 105,
 "titre": "Novice",
 "xp": 0
 },
@@ -1155,7 +1171,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 103,
+"rang": 104,
 "titre": "Novice",
 "xp": 0
 },
@@ -1257,7 +1273,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 111,
+"rang": 112,
 "titre": "Novice",
 "xp": 0
 },
@@ -1273,7 +1289,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 105,
+"rang": 106,
 "titre": "Novice",
 "xp": 0
 },
@@ -1384,7 +1400,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 100,
+"rang": 101,
 "titre": "Novice",
 "xp": 0
 },
@@ -1408,7 +1424,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 110,
+"rang": 111,
 "titre": "Novice",
 "xp": 0
 },
@@ -1728,7 +1744,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 106,
+"rang": 107,
 "titre": "Novice",
 "xp": 0
 },
@@ -2184,7 +2200,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 108,
+"rang": 109,
 "titre": "Novice",
 "xp": 0
 },
@@ -2200,7 +2216,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 109,
+"rang": 110,
 "titre": "Novice",
 "xp": 0
 },
@@ -2216,7 +2232,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 102,
+"rang": 103,
 "titre": "Novice",
 "xp": 0
 },
@@ -2253,7 +2269,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 107,
+"rang": 108,
 "titre": "Novice",
 "xp": 0
 },
@@ -2269,7 +2285,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 96,
+"rang": 97,
 "titre": "Novice",
 "xp": 0
 },
@@ -2314,7 +2330,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 99,
+"rang": 100,
 "titre": "Novice",
 "xp": 0
 },
@@ -2366,7 +2382,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 98,
+"rang": 99,
 "titre": "Novice",
 "xp": 0
 },
@@ -2617,7 +2633,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 94,
+"rang": 95,
 "titre": "Novice",
 "xp": 0
 },
