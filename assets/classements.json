@@ -118,7 +118,7 @@
   {
    "nom": "NeiKoTV",
    "ile": "neiko",
-   "valeur": 10364
+   "valeur": 10368
   },
   {
    "nom": "EP_ByBy",
@@ -138,7 +138,7 @@
  ],
  "dropper": {
   "semaine": {
-   "nom": "L'End",
+   "nom": "Abysses",
    "top": []
   },
   "complet": [
@@ -656,5 +656,5 @@
    }
   ]
  },
- "maj": "2026-12-13T23:07"
+ "maj": "2026-12-14T06:07"
 }
