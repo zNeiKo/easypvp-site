@@ -183,6 +183,10 @@
       "valeur": 5774
      },
      {
+      "nom": "jimjimwat",
+      "valeur": 6083
+     },
+     {
       "nom": "sylveonoriginal",
       "valeur": 6182
      }
@@ -235,6 +239,10 @@
       "valeur": 5637
      },
      {
+      "nom": "jimjimwat",
+      "valeur": 5769
+     },
+     {
       "nom": "NeiKoTV",
       "valeur": 5788
      },
@@ -283,6 +291,10 @@
       "valeur": 5746
      },
      {
+      "nom": "jimjimwat",
+      "valeur": 5775
+     },
+     {
       "nom": "sylveonoriginal",
       "valeur": 5988
      }
@@ -309,6 +321,10 @@
      {
       "nom": "sylveonoriginal",
       "valeur": 5987
+     },
+     {
+      "nom": "jimjimwat",
+      "valeur": 6087
      }
     ]
    },
@@ -338,6 +354,10 @@
     "id": "end",
     "nom": "L'End",
     "top": [
+     {
+      "nom": "jimjimwat",
+      "valeur": 5668
+     },
      {
       "nom": "NeiKoTV",
       "valeur": 5687
@@ -656,5 +676,5 @@
    }
   ]
  },
- "maj": "2026-12-14T18:07"
+ "maj": "2026-12-15T19:07"
 }
