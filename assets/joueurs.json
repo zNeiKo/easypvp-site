@@ -2349,6 +2349,22 @@
 },
 "vu": "2026-12-06"
 },
+"titi_ana": {
+"niveau": {
+"dans": 0,
+"niveau": 1,
+"pour": 100,
+"rang": 115,
+"titre": "Novice",
+"xp": 0
+},
+"nom": "Titi_Ana",
+"passeport": {
+"etapes": 0,
+"fini": false
+},
+"vu": "2026-12-16"
+},
 "tobirama1800": {
 "niveau": {
 "dans": 0,
