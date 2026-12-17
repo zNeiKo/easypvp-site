@@ -153,6 +153,10 @@
    {
     "nom": "EP_ByBy",
     "valeur": 32011
+   },
+   {
+    "nom": "Mendra28",
+    "valeur": 167711
    }
   ],
   "marathon": [
@@ -183,12 +187,24 @@
       "valeur": 5774
      },
      {
+      "nom": "DaSireSeesYou",
+      "valeur": 5987
+     },
+     {
       "nom": "jimjimwat",
       "valeur": 6083
      },
      {
       "nom": "sylveonoriginal",
       "valeur": 6182
+     },
+     {
+      "nom": "Matyshe",
+      "valeur": 6983
+     },
+     {
+      "nom": "Mendra28",
+      "valeur": 7719
      }
     ]
    },
@@ -196,6 +212,10 @@
     "id": "jungle",
     "nom": "Temple de la jungle",
     "top": [
+     {
+      "nom": "DaSireSeesYou",
+      "valeur": 5506
+     },
      {
       "nom": "LouanFr2015",
       "valeur": 5581
@@ -243,12 +263,24 @@
       "valeur": 5769
      },
      {
+      "nom": "Matyshe",
+      "valeur": 5779
+     },
+     {
       "nom": "NeiKoTV",
       "valeur": 5788
      },
      {
+      "nom": "Mendra28",
+      "valeur": 5863
+     },
+     {
       "nom": "sylveonoriginal",
       "valeur": 5936
+     },
+     {
+      "nom": "DaSireSeesYou",
+      "valeur": 6647
      }
     ]
    },
@@ -265,6 +297,10 @@
       "valeur": 5687
      },
      {
+      "nom": "DaSireSeesYou",
+      "valeur": 5688
+     },
+     {
       "nom": "Zertipe",
       "valeur": 5948
      },
@@ -275,6 +311,10 @@
      {
       "nom": "sylveonoriginal",
       "valeur": 6039
+     },
+     {
+      "nom": "Matyshe",
+      "valeur": 6326
      },
      {
       "nom": "ScrYn0",
@@ -295,8 +335,20 @@
       "valeur": 5775
      },
      {
+      "nom": "Mendra28",
+      "valeur": 5944
+     },
+     {
+      "nom": "DaSireSeesYou",
+      "valeur": 5985
+     },
+     {
       "nom": "sylveonoriginal",
       "valeur": 5988
+     },
+     {
+      "nom": "Matyshe",
+      "valeur": 6685
      }
     ]
    },
@@ -319,12 +371,24 @@
       "valeur": 5738
      },
      {
+      "nom": "DaSireSeesYou",
+      "valeur": 5985
+     },
+     {
       "nom": "sylveonoriginal",
       "valeur": 5987
      },
      {
       "nom": "jimjimwat",
       "valeur": 6087
+     },
+     {
+      "nom": "Mendra28",
+      "valeur": 6119
+     },
+     {
+      "nom": "Matyshe",
+      "valeur": 6221
      }
     ]
    },
@@ -345,6 +409,14 @@
       "valeur": 5769
      },
      {
+      "nom": "DaSireSeesYou",
+      "valeur": 5988
+     },
+     {
+      "nom": "Matyshe",
+      "valeur": 6021
+     },
+     {
       "nom": "ScrYn0",
       "valeur": 6410
      }
@@ -361,6 +433,18 @@
      {
       "nom": "NeiKoTV",
       "valeur": 5687
+     },
+     {
+      "nom": "DaSireSeesYou",
+      "valeur": 5852
+     },
+     {
+      "nom": "Matyshe",
+      "valeur": 5984
+     },
+     {
+      "nom": "Mendra28",
+      "valeur": 6086
      },
      {
       "nom": "sylveonoriginal",
@@ -381,8 +465,16 @@
       "valeur": 5669
      },
      {
+      "nom": "Matyshe",
+      "valeur": 5769
+     },
+     {
       "nom": "NeiKoTV",
       "valeur": 5787
+     },
+     {
+      "nom": "DaSireSeesYou",
+      "valeur": 5887
      },
      {
       "nom": "ihqo",
@@ -430,6 +522,10 @@
     "valeur": 60
    },
    {
+    "nom": "Matyshe",
+    "valeur": 42
+   },
+   {
     "nom": "EP_ByBy",
     "valeur": 35
    },
@@ -442,11 +538,23 @@
     "valeur": 26
    },
    {
+    "nom": "DaSireSeesYou",
+    "valeur": 13
+   },
+   {
+    "nom": "Mendra28",
+    "valeur": 13
+   },
+   {
     "nom": "ScrYn0",
     "valeur": 11
    }
   ],
   "chercheurs": [
+   {
+    "nom": "Matyshe",
+    "valeur": 2
+   },
    {
     "nom": "ByByV2",
     "valeur": 1
@@ -477,6 +585,18 @@
    },
    {
     "nom": "ByByV2",
+    "valeur": 1
+   },
+   {
+    "nom": "DaSireSeesYou",
+    "valeur": 1
+   },
+   {
+    "nom": "Matyshe",
+    "valeur": 1
+   },
+   {
+    "nom": "Mendra28",
     "valeur": 1
    },
    {
@@ -676,5 +796,5 @@
    }
   ]
  },
- "maj": "2026-12-15T19:07"
+ "maj": "2026-12-17T22:07"
 }
