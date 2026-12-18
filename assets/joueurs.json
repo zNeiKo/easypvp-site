@@ -646,7 +646,7 @@
 "dans": 111,
 "niveau": 3,
 "pour": 150,
-"rang": 9,
+"rang": 10,
 "titre": "Novice",
 "xp": 336
 },
@@ -706,7 +706,7 @@
 },
 "maps": [
 {
-"essais": 217,
+"essais": 341,
 "jaime": 2,
 "nom": "ez en vrai"
 }
@@ -1916,8 +1916,8 @@
 },
 "maps": [
 {
-"essais": 26,
-"jaime": 2,
+"essais": 115,
+"jaime": 3,
 "nom": "en vrai ez"
 }
 ],
@@ -2161,7 +2161,7 @@
 "dans": 95,
 "niveau": 3,
 "pour": 150,
-"rang": 10,
+"rang": 11,
 "titre": "Novice",
 "xp": 320
 },
@@ -2534,8 +2534,8 @@
 {
 "id": "j1",
 "nom": "en vrai ez (map de joueur)",
-"rang": 1,
-"sur": 1,
+"rang": 2,
+"sur": 2,
 "temps": 6088
 },
 {
@@ -2710,15 +2710,22 @@
 "rang": 1,
 "sur": 7,
 "temps": 5386
+},
+{
+"id": "j1",
+"nom": "en vrai ez (map de joueur)",
+"rang": 1,
+"sur": 2,
+"temps": 6085
 }
 ],
 "niveau": {
-"dans": 82,
+"dans": 120,
 "niveau": 3,
 "pour": 150,
-"rang": 11,
+"rang": 9,
 "titre": "Novice",
-"xp": 307
+"xp": 345
 },
 "nom": "thomzer59",
 "passeport": {

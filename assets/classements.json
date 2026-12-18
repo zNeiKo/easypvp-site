@@ -530,13 +530,13 @@
   "victoires": [],
   "joueurs": [
    {
-    "nom": "EP_ByBy",
-    "map": "ez en vrai",
-    "valeur": 2
-   },
-   {
     "nom": "NeiKoTV",
     "map": "en vrai ez",
+    "valeur": 3
+   },
+   {
+    "nom": "EP_ByBy",
+    "map": "ez en vrai",
     "valeur": 2
    }
   ]
@@ -801,15 +801,15 @@
    "titre": "Novice"
   },
   {
-   "nom": "eluale",
+   "nom": "thomzer59",
    "valeur": 3,
-   "xp": 336,
+   "xp": 345,
    "titre": "Novice"
   },
   {
-   "nom": "QtnRBT",
+   "nom": "eluale",
    "valeur": 3,
-   "xp": 320,
+   "xp": 336,
    "titre": "Novice"
   }
  ],
@@ -836,5 +836,5 @@
    }
   ]
  },
- "maj": "2026-12-18T21:07"
+ "maj": "2026-12-18T22:07"
 }
