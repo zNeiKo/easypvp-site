@@ -795,7 +795,7 @@
    "titre": "Novice"
   },
   {
-   "nom": "xg300Shader",
+   "nom": "xbox360Gamer2011",
    "valeur": 4,
    "xp": 406,
    "titre": "Novice"
@@ -816,7 +816,7 @@
  "votes": {
   "mois": "décembre 2026",
   "cle": "2026-12",
-  "total": 5,
+  "total": 6,
   "votants": 2,
   "paliers": [
    {
@@ -836,5 +836,5 @@
    }
   ]
  },
- "maj": "2026-12-18T22:07"
+ "maj": "2026-12-19T19:07"
 }
