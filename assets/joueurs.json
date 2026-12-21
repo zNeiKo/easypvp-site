@@ -1467,7 +1467,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 125,
+"rang": 126,
 "titre": "Novice",
 "xp": 0
 },
@@ -1783,7 +1783,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 124,
+"rang": 125,
 "titre": "Novice",
 "xp": 0
 },
@@ -2350,6 +2350,22 @@
 "nom": "ShadowClaw2134",
 "vu": "2026-10-17"
 },
+"shorky_qwq": {
+"niveau": {
+"dans": 0,
+"niveau": 1,
+"pour": 100,
+"rang": 121,
+"titre": "Novice",
+"xp": 0
+},
+"nom": "Shorky_QwQ",
+"passeport": {
+"etapes": 0,
+"fini": false
+},
+"vu": "2026-12-21"
+},
 "skayards": {
 "niveau": {
 "dans": 2,
@@ -2591,7 +2607,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 122,
+"rang": 123,
 "titre": "Novice",
 "xp": 0
 },
@@ -2607,7 +2623,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 123,
+"rang": 124,
 "titre": "Novice",
 "xp": 0
 },
@@ -2759,7 +2775,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 121,
+"rang": 122,
 "titre": "Novice",
 "xp": 0
 },
@@ -2775,7 +2791,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 126,
+"rang": 127,
 "titre": "Novice",
 "xp": 0
 },
