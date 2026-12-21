@@ -16,7 +16,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 109,
+"rang": 110,
 "titre": "Novice",
 "xp": 0
 },
@@ -37,7 +37,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 86,
+"rang": 87,
 "titre": "Novice",
 "xp": 2
 },
@@ -72,7 +72,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 101,
+"rang": 102,
 "titre": "Novice",
 "xp": 0
 },
@@ -107,7 +107,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 88,
+"rang": 89,
 "titre": "Novice",
 "xp": 2
 },
@@ -207,7 +207,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 94,
+"rang": 95,
 "titre": "Novice",
 "xp": 0
 },
@@ -274,6 +274,22 @@
 },
 "vu": "2026-11-28"
 },
+"blucrown": {
+"niveau": {
+"dans": 2,
+"niveau": 1,
+"pour": 100,
+"rang": 83,
+"titre": "Novice",
+"xp": 2
+},
+"nom": "BluCrown",
+"passeport": {
+"etapes": 0,
+"fini": false
+},
+"vu": "2026-12-21"
+},
 "bybyv2": {
 "cachecache": {
 "parties": 1,
@@ -337,7 +353,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 103,
+"rang": 104,
 "titre": "Novice",
 "xp": 0
 },
@@ -373,7 +389,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 111,
+"rang": 112,
 "titre": "Novice",
 "xp": 0
 },
@@ -421,7 +437,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 100,
+"rang": 101,
 "titre": "Novice",
 "xp": 0
 },
@@ -545,7 +561,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 107,
+"rang": 108,
 "titre": "Novice",
 "xp": 0
 },
@@ -581,7 +597,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 105,
+"rang": 106,
 "titre": "Novice",
 "xp": 0
 },
@@ -597,7 +613,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 116,
+"rang": 117,
 "titre": "Novice",
 "xp": 0
 },
@@ -766,7 +782,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 119,
+"rang": 120,
 "titre": "Novice",
 "xp": 0
 },
@@ -782,7 +798,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 84,
+"rang": 85,
 "titre": "Novice",
 "xp": 2
 },
@@ -1067,7 +1083,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 102,
+"rang": 103,
 "titre": "Novice",
 "xp": 0
 },
@@ -1103,7 +1119,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 99,
+"rang": 100,
 "titre": "Novice",
 "xp": 0
 },
@@ -1296,7 +1312,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 92,
+"rang": 93,
 "titre": "Novice",
 "xp": 2
 },
@@ -1315,7 +1331,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 96,
+"rang": 97,
 "titre": "Novice",
 "xp": 0
 },
@@ -1365,7 +1381,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 118,
+"rang": 119,
 "titre": "Novice",
 "xp": 0
 },
@@ -1401,7 +1417,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 85,
+"rang": 86,
 "titre": "Novice",
 "xp": 2
 },
@@ -1467,7 +1483,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 127,
+"rang": 128,
 "titre": "Novice",
 "xp": 0
 },
@@ -1483,7 +1499,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 120,
+"rang": 121,
 "titre": "Novice",
 "xp": 0
 },
@@ -1535,7 +1551,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 106,
+"rang": 107,
 "titre": "Novice",
 "xp": 0
 },
@@ -1633,7 +1649,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 98,
+"rang": 99,
 "titre": "Novice",
 "xp": 0
 },
@@ -1649,7 +1665,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 95,
+"rang": 96,
 "titre": "Novice",
 "xp": 0
 },
@@ -1775,7 +1791,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 114,
+"rang": 115,
 "titre": "Novice",
 "xp": 0
 },
@@ -1799,7 +1815,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 126,
+"rang": 127,
 "titre": "Novice",
 "xp": 0
 },
@@ -1815,7 +1831,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 93,
+"rang": 94,
 "titre": "Novice",
 "xp": 2
 },
@@ -2083,7 +2099,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 83,
+"rang": 84,
 "titre": "Novice",
 "xp": 2
 },
@@ -2099,7 +2115,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 89,
+"rang": 90,
 "titre": "Novice",
 "xp": 2
 },
@@ -2135,7 +2151,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 121,
+"rang": 122,
 "titre": "Novice",
 "xp": 0
 },
@@ -2371,7 +2387,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 122,
+"rang": 123,
 "titre": "Novice",
 "xp": 0
 },
@@ -2387,7 +2403,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 90,
+"rang": 91,
 "titre": "Novice",
 "xp": 2
 },
@@ -2408,7 +2424,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 87,
+"rang": 88,
 "titre": "Novice",
 "xp": 2
 },
@@ -2623,7 +2639,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 124,
+"rang": 125,
 "titre": "Novice",
 "xp": 0
 },
@@ -2639,7 +2655,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 125,
+"rang": 126,
 "titre": "Novice",
 "xp": 0
 },
@@ -2655,7 +2671,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 117,
+"rang": 118,
 "titre": "Novice",
 "xp": 0
 },
@@ -2791,7 +2807,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 123,
+"rang": 124,
 "titre": "Novice",
 "xp": 0
 },
@@ -2807,7 +2823,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 128,
+"rang": 129,
 "titre": "Novice",
 "xp": 0
 },
@@ -2823,7 +2839,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 110,
+"rang": 111,
 "titre": "Novice",
 "xp": 0
 },
@@ -2839,7 +2855,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 104,
+"rang": 105,
 "titre": "Novice",
 "xp": 0
 },
@@ -2859,7 +2875,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 115,
+"rang": 116,
 "titre": "Novice",
 "xp": 0
 },
@@ -2900,7 +2916,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 113,
+"rang": 114,
 "titre": "Novice",
 "xp": 0
 },
@@ -2932,7 +2948,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 97,
+"rang": 98,
 "titre": "Novice",
 "xp": 0
 },
@@ -2952,7 +2968,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 112,
+"rang": 113,
 "titre": "Novice",
 "xp": 0
 },
@@ -3022,7 +3038,7 @@
 "dans": 2,
 "niveau": 1,
 "pour": 100,
-"rang": 91,
+"rang": 92,
 "titre": "Novice",
 "xp": 2
 },
@@ -3203,7 +3219,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 108,
+"rang": 109,
 "titre": "Novice",
 "xp": 0
 },
