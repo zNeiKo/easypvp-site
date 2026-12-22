@@ -56,7 +56,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 48,
+"rang": 49,
 "titre": "Novice",
 "xp": 6
 },
@@ -175,7 +175,7 @@
 "dans": 8,
 "niveau": 1,
 "pour": 100,
-"rang": 37,
+"rang": 38,
 "titre": "Novice",
 "xp": 8
 },
@@ -259,7 +259,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 39,
+"rang": 40,
 "titre": "Novice",
 "xp": 6
 },
@@ -308,12 +308,12 @@
 },
 "buzzchepa": {
 "niveau": {
-"dans": 4,
+"dans": 10,
 "niveau": 1,
 "pour": 100,
-"rang": 55,
+"rang": 37,
 "titre": "Novice",
-"xp": 4
+"xp": 10
 },
 "nom": "BUZZCHEPA",
 "passeport": {
@@ -970,7 +970,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 50,
+"rang": 51,
 "titre": "Novice",
 "xp": 4
 },
@@ -1003,7 +1003,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 47,
+"rang": 48,
 "titre": "Novice",
 "xp": 6
 },
@@ -1056,7 +1056,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 41,
+"rang": 42,
 "titre": "Novice",
 "xp": 6
 },
@@ -1167,7 +1167,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 53,
+"rang": 54,
 "titre": "Novice",
 "xp": 4
 },
@@ -1260,7 +1260,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 44,
+"rang": 45,
 "titre": "Novice",
 "xp": 6
 },
@@ -1272,7 +1272,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 40,
+"rang": 41,
 "titre": "Novice",
 "xp": 6
 },
@@ -1292,7 +1292,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 43,
+"rang": 44,
 "titre": "Novice",
 "xp": 6
 },
@@ -1433,7 +1433,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 54,
+"rang": 55,
 "titre": "Novice",
 "xp": 4
 },
@@ -1567,7 +1567,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 45,
+"rang": 46,
 "titre": "Novice",
 "xp": 6
 },
@@ -2095,7 +2095,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 49,
+"rang": 50,
 "titre": "Novice",
 "xp": 4
 },
@@ -2111,7 +2111,7 @@
 "dans": 8,
 "niveau": 1,
 "pour": 100,
-"rang": 38,
+"rang": 39,
 "titre": "Novice",
 "xp": 8
 },
@@ -2131,7 +2131,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 52,
+"rang": 53,
 "titre": "Novice",
 "xp": 4
 },
@@ -2334,7 +2334,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 42,
+"rang": 43,
 "titre": "Novice",
 "xp": 6
 },
@@ -2504,7 +2504,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 46,
+"rang": 47,
 "titre": "Novice",
 "xp": 6
 },
@@ -3170,7 +3170,7 @@
 "dans": 4,
 "niveau": 1,
 "pour": 100,
-"rang": 51,
+"rang": 52,
 "titre": "Novice",
 "xp": 4
 },
