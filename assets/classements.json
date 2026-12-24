@@ -118,7 +118,7 @@
   {
    "nom": "NeiKoTV",
    "ile": "neiko",
-   "valeur": 10368
+   "valeur": 10389
   },
   {
    "nom": "EP_ByBy",
@@ -763,7 +763,7 @@
   {
    "nom": "NeiKoTV",
    "valeur": 15,
-   "xp": 3737,
+   "xp": 3806,
    "titre": "Apprenti"
   },
   {
@@ -844,5 +844,5 @@
    }
   ]
  },
- "maj": "2026-12-24T17:07"
+ "maj": "2026-12-24T18:07"
 }
