@@ -42,10 +42,58 @@
   }
  ],
  "practice": {
-  "kits": [],
+  "kits": [
+   {
+    "kit": "Archer",
+    "top": [
+     {
+      "nom": "zeuxxxxxx",
+      "valeur": 1015
+     },
+     {
+      "nom": "yenear",
+      "valeur": 985
+     }
+    ]
+   },
+   {
+    "kit": "Iron",
+    "top": [
+     {
+      "nom": "yenear",
+      "valeur": 1023
+     },
+     {
+      "nom": "zeuxxxxxx",
+      "valeur": 977
+     }
+    ]
+   },
+   {
+    "kit": "UHC",
+    "top": [
+     {
+      "nom": "yenear",
+      "valeur": 1005
+     },
+     {
+      "nom": "zeuxxxxxx",
+      "valeur": 995
+     }
+    ]
+   }
+  ],
   "victoires": [
    {
     "nom": "frelons_",
+    "valeur": 2
+   },
+   {
+    "nom": "yenear",
+    "valeur": 2
+   },
+   {
+    "nom": "zeuxxxxxx",
     "valeur": 2
    },
    {
@@ -70,22 +118,27 @@
   {
    "nom": "NeiKoTV",
    "ile": "neiko",
-   "valeur": 10363
+   "valeur": 10368
   },
   {
    "nom": "EP_ByBy",
    "ile": "bibouze",
-   "valeur": 6391
+   "valeur": 6301
   },
   {
    "nom": "Wisteriashrim40",
    "ile": "DIH",
    "valeur": 248
+  },
+  {
+   "nom": "eluale",
+   "ile": "ezzz",
+   "valeur": 110
   }
  ],
  "dropper": {
   "semaine": {
-   "nom": "Pyramide",
+   "nom": "Prisme",
    "top": []
   },
   "complet": [
@@ -94,12 +147,20 @@
     "valeur": 27767
    },
    {
+    "nom": "thomzer59",
+    "valeur": 28768
+   },
+   {
     "nom": "sylveonoriginal",
     "valeur": 29241
    },
    {
     "nom": "EP_ByBy",
     "valeur": 32011
+   },
+   {
+    "nom": "Mendra28",
+    "valeur": 167711
    }
   ],
   "marathon": [
@@ -122,12 +183,36 @@
     "nom": "Glacier",
     "top": [
      {
+      "nom": "thomzer59",
+      "valeur": 5668
+     },
+     {
+      "nom": "LouanFr2015",
+      "valeur": 5687
+     },
+     {
       "nom": "NeiKoTV",
       "valeur": 5774
      },
      {
+      "nom": "DaSireSeesYou",
+      "valeur": 5987
+     },
+     {
+      "nom": "jimjimwat",
+      "valeur": 6083
+     },
+     {
       "nom": "sylveonoriginal",
       "valeur": 6182
+     },
+     {
+      "nom": "Matyshe",
+      "valeur": 6983
+     },
+     {
+      "nom": "Mendra28",
+      "valeur": 7719
      }
     ]
    },
@@ -135,6 +220,18 @@
     "id": "jungle",
     "nom": "Temple de la jungle",
     "top": [
+     {
+      "nom": "thomzer59",
+      "valeur": 5436
+     },
+     {
+      "nom": "DaSireSeesYou",
+      "valeur": 5506
+     },
+     {
+      "nom": "LouanFr2015",
+      "valeur": 5581
+     },
      {
       "nom": "Zertipe",
       "valeur": 5685
@@ -148,16 +245,20 @@
       "valeur": 5988
      },
      {
+      "nom": "Minipitax",
+      "valeur": 6603
+     },
+     {
+      "nom": "eluale",
+      "valeur": 6687
+     },
+     {
       "nom": "ScrYn0",
       "valeur": 6802
      },
      {
       "nom": "QtnRBT",
       "valeur": 7570
-     },
-     {
-      "nom": "ihqo",
-      "valeur": 9299
      }
     ]
    },
@@ -166,12 +267,36 @@
     "nom": "Pyramide",
     "top": [
      {
+      "nom": "thomzer59",
+      "valeur": 5624
+     },
+     {
+      "nom": "LouanFr2015",
+      "valeur": 5637
+     },
+     {
+      "nom": "jimjimwat",
+      "valeur": 5769
+     },
+     {
+      "nom": "Matyshe",
+      "valeur": 5779
+     },
+     {
       "nom": "NeiKoTV",
       "valeur": 5788
      },
      {
+      "nom": "Mendra28",
+      "valeur": 5863
+     },
+     {
       "nom": "sylveonoriginal",
       "valeur": 5936
+     },
+     {
+      "nom": "DaSireSeesYou",
+      "valeur": 6647
      }
     ]
    },
@@ -180,8 +305,20 @@
     "nom": "Bibliothèque",
     "top": [
      {
+      "nom": "thomzer59",
+      "valeur": 5486
+     },
+     {
+      "nom": "LouanFr2015",
+      "valeur": 5550
+     },
+     {
       "nom": "NeiKoTV",
       "valeur": 5687
+     },
+     {
+      "nom": "DaSireSeesYou",
+      "valeur": 5688
      },
      {
       "nom": "Zertipe",
@@ -196,6 +333,14 @@
       "valeur": 6039
      },
      {
+      "nom": "Matyshe",
+      "valeur": 6326
+     },
+     {
+      "nom": "Minipitax",
+      "valeur": 6508
+     },
+     {
       "nom": "ScrYn0",
       "valeur": 13133
      }
@@ -206,12 +351,32 @@
     "nom": "Mine abandonnée",
     "top": [
      {
+      "nom": "thomzer59",
+      "valeur": 5672
+     },
+     {
       "nom": "NeiKoTV",
       "valeur": 5746
      },
      {
+      "nom": "jimjimwat",
+      "valeur": 5775
+     },
+     {
+      "nom": "Mendra28",
+      "valeur": 5944
+     },
+     {
+      "nom": "DaSireSeesYou",
+      "valeur": 5985
+     },
+     {
       "nom": "sylveonoriginal",
       "valeur": 5988
+     },
+     {
+      "nom": "Matyshe",
+      "valeur": 6685
      }
     ]
    },
@@ -230,12 +395,32 @@
     "nom": "Abysses",
     "top": [
      {
+      "nom": "thomzer59",
+      "valeur": 5686
+     },
+     {
       "nom": "NeiKoTV",
       "valeur": 5738
      },
      {
+      "nom": "DaSireSeesYou",
+      "valeur": 5985
+     },
+     {
       "nom": "sylveonoriginal",
       "valeur": 5987
+     },
+     {
+      "nom": "jimjimwat",
+      "valeur": 6087
+     },
+     {
+      "nom": "Mendra28",
+      "valeur": 6119
+     },
+     {
+      "nom": "Matyshe",
+      "valeur": 6221
      }
     ]
    },
@@ -243,6 +428,10 @@
     "id": "celeste",
     "nom": "Cité céleste",
     "top": [
+     {
+      "nom": "thomzer59",
+      "valeur": 5585
+     },
      {
       "nom": "NeiKoTV",
       "valeur": 5664
@@ -256,6 +445,18 @@
       "valeur": 5769
      },
      {
+      "nom": "Minipitax",
+      "valeur": 5769
+     },
+     {
+      "nom": "DaSireSeesYou",
+      "valeur": 5988
+     },
+     {
+      "nom": "Matyshe",
+      "valeur": 6021
+     },
+     {
       "nom": "ScrYn0",
       "valeur": 6410
      }
@@ -266,8 +467,28 @@
     "nom": "L'End",
     "top": [
      {
+      "nom": "thomzer59",
+      "valeur": 5663
+     },
+     {
+      "nom": "jimjimwat",
+      "valeur": 5668
+     },
+     {
       "nom": "NeiKoTV",
       "valeur": 5687
+     },
+     {
+      "nom": "DaSireSeesYou",
+      "valeur": 5852
+     },
+     {
+      "nom": "Matyshe",
+      "valeur": 5984
+     },
+     {
+      "nom": "Mendra28",
+      "valeur": 6086
      },
      {
       "nom": "sylveonoriginal",
@@ -284,12 +505,24 @@
     "nom": "Prisme",
     "top": [
      {
+      "nom": "thomzer59",
+      "valeur": 5386
+     },
+     {
       "nom": "sylveonoriginal",
       "valeur": 5669
      },
      {
+      "nom": "Matyshe",
+      "valeur": 5769
+     },
+     {
       "nom": "NeiKoTV",
       "valeur": 5787
+     },
+     {
+      "nom": "DaSireSeesYou",
+      "valeur": 5887
      },
      {
       "nom": "ihqo",
@@ -305,13 +538,13 @@
   "victoires": [],
   "joueurs": [
    {
-    "nom": "EP_ByBy",
-    "map": "ez en vrai",
-    "valeur": 2
-   },
-   {
     "nom": "NeiKoTV",
     "map": "en vrai ez",
+    "valeur": 3
+   },
+   {
+    "nom": "EP_ByBy",
+    "map": "ez en vrai",
     "valeur": 2
    }
   ]
@@ -324,21 +557,41 @@
   {
    "nom": "NeiKoTV",
    "valeur": 39401
+  },
+  {
+   "nom": "eluale",
+   "valeur": 48400
   }
  ],
  "cachecache": {
   "points": [
    {
+    "nom": "NeiKoTV",
+    "valeur": 60
+   },
+   {
+    "nom": "Matyshe",
+    "valeur": 42
+   },
+   {
     "nom": "EP_ByBy",
     "valeur": 35
    },
    {
-    "nom": "NeiKoTV",
-    "valeur": 33
+    "nom": "ByByV2",
+    "valeur": 26
    },
    {
     "nom": "QtnRBT",
     "valeur": 26
+   },
+   {
+    "nom": "DaSireSeesYou",
+    "valeur": 13
+   },
+   {
+    "nom": "Mendra28",
+    "valeur": 13
    },
    {
     "nom": "ScrYn0",
@@ -346,6 +599,14 @@
    }
   ],
   "chercheurs": [
+   {
+    "nom": "Matyshe",
+    "valeur": 2
+   },
+   {
+    "nom": "ByByV2",
+    "valeur": 1
+   },
    {
     "nom": "NeiKoTV",
     "valeur": 1
@@ -368,6 +629,22 @@
    },
    {
     "nom": "NeiKoTV",
+    "valeur": 2
+   },
+   {
+    "nom": "ByByV2",
+    "valeur": 1
+   },
+   {
+    "nom": "DaSireSeesYou",
+    "valeur": 1
+   },
+   {
+    "nom": "Matyshe",
+    "valeur": 1
+   },
+   {
+    "nom": "Mendra28",
     "valeur": 1
    },
    {
@@ -442,6 +719,10 @@
     "valeur": 2
    },
    {
+    "nom": "ByByV2",
+    "valeur": 1
+   },
+   {
     "nom": "EP_ByBy",
     "valeur": 1
    }
@@ -452,6 +733,10 @@
     "valeur": 10
    },
    {
+    "nom": "ByByV2",
+    "valeur": 5
+   },
+   {
     "nom": "EP_ByBy",
     "valeur": 5
    },
@@ -460,7 +745,12 @@
     "valeur": 3
    }
   ],
-  "rush_victoires": [],
+  "rush_victoires": [
+   {
+    "nom": "NeiKoTV",
+    "valeur": 1
+   }
+  ],
   "rush_finales": [],
   "rush_lits": [
    {
@@ -472,14 +762,14 @@
  "niveau": [
   {
    "nom": "NeiKoTV",
-   "valeur": 14,
-   "xp": 3284,
+   "valeur": 15,
+   "xp": 3737,
    "titre": "Apprenti"
   },
   {
    "nom": "EP_ByBy",
    "valeur": 12,
-   "xp": 2841,
+   "xp": 2847,
    "titre": "Apprenti"
   },
   {
@@ -507,35 +797,35 @@
    "titre": "Novice"
   },
   {
-   "nom": "QtnRBT",
+   "nom": "Kyoooo_o",
+   "valeur": 4,
+   "xp": 416,
+   "titre": "Novice"
+  },
+  {
+   "nom": "xbox360Gamer2011",
+   "valeur": 4,
+   "xp": 409,
+   "titre": "Novice"
+  },
+  {
+   "nom": "thomzer59",
    "valeur": 3,
-   "xp": 320,
+   "xp": 345,
    "titre": "Novice"
   },
   {
-   "nom": "thimote0270",
+   "nom": "eluale",
    "valeur": 3,
-   "xp": 250,
-   "titre": "Novice"
-  },
-  {
-   "nom": ".RangerNoah2508",
-   "valeur": 2,
-   "xp": 110,
-   "titre": "Novice"
-  },
-  {
-   "nom": "Chouw3ps",
-   "valeur": 1,
-   "xp": 72,
+   "xp": 336,
    "titre": "Novice"
   }
  ],
  "votes": {
   "mois": "décembre 2026",
   "cle": "2026-12",
-  "total": 0,
-  "votants": 0,
+  "total": 6,
+  "votants": 2,
   "paliers": [
    {
     "votes": 100,
@@ -554,5 +844,5 @@
    }
   ]
  },
- "maj": "2026-12-01T06:07"
+ "maj": "2026-12-24T17:07"
 }
