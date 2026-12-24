@@ -245,6 +245,10 @@
       "valeur": 5988
      },
      {
+      "nom": "Minipitax",
+      "valeur": 6603
+     },
+     {
       "nom": "eluale",
       "valeur": 6687
      },
@@ -255,10 +259,6 @@
      {
       "nom": "QtnRBT",
       "valeur": 7570
-     },
-     {
-      "nom": "ihqo",
-      "valeur": 9299
      }
     ]
    },
@@ -335,6 +335,10 @@
      {
       "nom": "Matyshe",
       "valeur": 6326
+     },
+     {
+      "nom": "Minipitax",
+      "valeur": 6508
      },
      {
       "nom": "ScrYn0",
@@ -438,6 +442,10 @@
      },
      {
       "nom": "sylveonoriginal",
+      "valeur": 5769
+     },
+     {
+      "nom": "Minipitax",
       "valeur": 5769
      },
      {
@@ -836,5 +844,5 @@
    }
   ]
  },
- "maj": "2026-12-21T06:07"
+ "maj": "2026-12-24T11:07"
 }
