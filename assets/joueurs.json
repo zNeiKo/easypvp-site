@@ -1172,7 +1172,7 @@
 "dans": 49,
 "niveau": 1,
 "pour": 100,
-"rang": 26,
+"rang": 27,
 "titre": "Novice",
 "xp": 49
 },
@@ -1297,7 +1297,7 @@
 "dans": 49,
 "niveau": 1,
 "pour": 100,
-"rang": 27,
+"rang": 28,
 "titre": "Novice",
 "xp": 49
 },
@@ -1913,19 +1913,19 @@
 }
 ],
 "niveau": {
-"dans": 47,
+"dans": 53,
 "niveau": 1,
 "pour": 100,
-"rang": 29,
+"rang": 26,
 "titre": "Novice",
-"xp": 47
+"xp": 53
 },
 "nom": "Minipitax",
 "passeport": {
 "etapes": 1,
 "fini": false
 },
-"vu": "2026-12-24"
+"vu": "2026-12-26"
 },
 "minit_tchay": {
 "niveau": {
@@ -3382,7 +3382,7 @@
 "dans": 48,
 "niveau": 1,
 "pour": 100,
-"rang": 28,
+"rang": 29,
 "titre": "Novice",
 "xp": 48
 },
