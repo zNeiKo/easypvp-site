@@ -2858,6 +2858,22 @@
 },
 "vu": "2026-11-28"
 },
+"tahatnt": {
+"niveau": {
+"dans": 0,
+"niveau": 1,
+"pour": 100,
+"rang": 141,
+"titre": "Novice",
+"xp": 0
+},
+"nom": "TahaTNT",
+"passeport": {
+"etapes": 0,
+"fini": false
+},
+"vu": "2026-12-27"
+},
 "the_death7695": {
 "niveau": {
 "dans": 0,
