@@ -1251,6 +1251,22 @@
 },
 "vu": "2026-10-30"
 },
+"jbanned_": {
+"niveau": {
+"dans": 0,
+"niveau": 1,
+"pour": 100,
+"rang": 134,
+"titre": "Novice",
+"xp": 0
+},
+"nom": "JBanned_",
+"passeport": {
+"etapes": 0,
+"fini": false
+},
+"vu": "2026-12-28"
+},
 "jeuneherisson": {
 "nom": "JeuneHerisson",
 "vu": "2026-10-13"
@@ -1604,7 +1620,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 139,
+"rang": 140,
 "titre": "Novice",
 "xp": 0
 },
@@ -1991,7 +2007,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 138,
+"rang": 139,
 "titre": "Novice",
 "xp": 0
 },
@@ -2579,7 +2595,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 134,
+"rang": 135,
 "titre": "Novice",
 "xp": 0
 },
@@ -2847,7 +2863,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 136,
+"rang": 137,
 "titre": "Novice",
 "xp": 0
 },
@@ -2863,7 +2879,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 141,
+"rang": 142,
 "titre": "Novice",
 "xp": 0
 },
@@ -2879,7 +2895,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 137,
+"rang": 138,
 "titre": "Novice",
 "xp": 0
 },
@@ -3031,7 +3047,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 135,
+"rang": 136,
 "titre": "Novice",
 "xp": 0
 },
@@ -3047,7 +3063,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 140,
+"rang": 141,
 "titre": "Novice",
 "xp": 0
 },
