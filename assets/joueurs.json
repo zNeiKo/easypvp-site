@@ -2709,19 +2709,19 @@
 },
 "soso59_": {
 "niveau": {
-"dans": 86,
+"dans": 88,
 "niveau": 2,
 "pour": 125,
 "rang": 16,
 "titre": "Novice",
-"xp": 186
+"xp": 188
 },
 "nom": "Soso59_",
 "passeport": {
 "etapes": 1,
 "fini": false
 },
-"vu": "2026-12-28"
+"vu": "2026-12-29"
 },
 "spindo_": {
 "nom": "Spindo_",
