@@ -1059,7 +1059,7 @@
 "dans": 12,
 "niveau": 1,
 "pour": 100,
-"rang": 34,
+"rang": 35,
 "titre": "Novice",
 "xp": 12
 },
@@ -1514,19 +1514,19 @@
 "legammer220": {
 "grade": "Joueur",
 "niveau": {
-"dans": 12,
+"dans": 14,
 "niveau": 1,
 "pour": 100,
-"rang": 35,
+"rang": 33,
 "titre": "Novice",
-"xp": 12
+"xp": 14
 },
 "nom": "LeGammer220",
 "passeport": {
 "etapes": 0,
 "fini": false
 },
-"vu": "2026-12-19"
+"vu": "2026-12-30"
 },
 "les_stars": {
 "grade": "Joueur",
@@ -3475,7 +3475,7 @@
 "dans": 14,
 "niveau": 1,
 "pour": 100,
-"rang": 33,
+"rang": 34,
 "titre": "Novice",
 "xp": 14
 },
