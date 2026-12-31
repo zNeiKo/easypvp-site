@@ -826,10 +826,10 @@
   }
  ],
  "votes": {
-  "mois": "décembre 2026",
-  "cle": "2026-12",
-  "total": 7,
-  "votants": 2,
+  "mois": "janvier 2027",
+  "cle": "2027-01",
+  "total": 0,
+  "votants": 0,
   "paliers": [
    {
     "votes": 100,
@@ -848,5 +848,5 @@
    }
   ]
  },
- "maj": "2026-12-28T06:07"
+ "maj": "2027-01-01T00:07"
 }
