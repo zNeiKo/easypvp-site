@@ -102,6 +102,22 @@
 "archers_95": {
 "nom": "archers_95"
 },
+"ardan3001": {
+"niveau": {
+"dans": 0,
+"niveau": 1,
+"pour": 100,
+"rang": 147,
+"titre": "Novice",
+"xp": 0
+},
+"nom": "ARDAN3001",
+"passeport": {
+"etapes": 0,
+"fini": false
+},
+"vu": "2027-01-01"
+},
 "arkadiusonytb": {
 "niveau": {
 "dans": 2,
@@ -1684,7 +1700,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 148,
+"rang": 149,
 "titre": "Novice",
 "xp": 0
 },
@@ -2087,7 +2103,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 147,
+"rang": 148,
 "titre": "Novice",
 "xp": 0
 },
@@ -2991,7 +3007,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 150,
+"rang": 151,
 "titre": "Novice",
 "xp": 0
 },
@@ -3192,7 +3208,7 @@
 "dans": 0,
 "niveau": 1,
 "pour": 100,
-"rang": 149,
+"rang": 150,
 "titre": "Novice",
 "xp": 0
 },
