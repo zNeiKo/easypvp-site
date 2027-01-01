@@ -3458,6 +3458,7 @@
 "vu": "2026-12-07"
 },
 "yenear": {
+"grade": "Joueur",
 "niveau": {
 "dans": 20,
 "niveau": 2,
@@ -3472,16 +3473,7 @@
 "fini": false
 },
 "practice": {
-"elo": {
-"Archer": 985,
-"Iron": 1023,
-"UHC": 1005
-},
-"rangs": {
-"Archer": 2,
-"Iron": 1,
-"UHC": 1
-},
+"elo": {},
 "victoires": 2
 },
 "vu": "2026-12-12"
@@ -3585,16 +3577,7 @@
 "fini": false
 },
 "practice": {
-"elo": {
-"Archer": 1015,
-"Iron": 977,
-"UHC": 995
-},
-"rangs": {
-"Archer": 1,
-"Iron": 2,
-"UHC": 2
-},
+"elo": {},
 "victoires": 2
 },
 "vu": "2026-12-12"
