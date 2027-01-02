@@ -223,7 +223,7 @@
 "dans": 8,
 "niveau": 1,
 "pour": 100,
-"rang": 41,
+"rang": 42,
 "titre": "Novice",
 "xp": 8
 },
@@ -391,7 +391,7 @@
 "dans": 10,
 "niveau": 1,
 "pour": 100,
-"rang": 40,
+"rang": 41,
 "titre": "Novice",
 "xp": 10
 },
@@ -1458,12 +1458,12 @@
 },
 "kotaota_": {
 "niveau": {
-"dans": 8,
+"dans": 10,
 "niveau": 1,
 "pour": 100,
-"rang": 42,
+"rang": 40,
 "titre": "Novice",
-"xp": 8
+"xp": 10
 },
 "nom": "Kotaota_",
 "passeport": {
