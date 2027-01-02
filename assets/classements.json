@@ -788,8 +788,8 @@
  "votes": {
   "mois": "janvier 2027",
   "cle": "2027-01",
-  "total": 0,
-  "votants": 0,
+  "total": 1,
+  "votants": 1,
   "paliers": [
    {
     "votes": 100,
@@ -808,5 +808,5 @@
    }
   ]
  },
- "maj": "2027-01-01T06:07"
+ "maj": "2027-01-02T19:07"
 }
