@@ -323,7 +323,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 43,
+"rang": 44,
 "titre": "Novice",
 "xp": 6
 },
@@ -1209,7 +1209,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 45,
+"rang": 46,
 "titre": "Novice",
 "xp": 6
 },
@@ -1441,7 +1441,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 44,
+"rang": 45,
 "titre": "Novice",
 "xp": 6
 },
@@ -1458,19 +1458,19 @@
 },
 "kotaota_": {
 "niveau": {
-"dans": 6,
+"dans": 8,
 "niveau": 1,
 "pour": 100,
-"rang": 47,
+"rang": 42,
 "titre": "Novice",
-"xp": 6
+"xp": 8
 },
 "nom": "Kotaota_",
 "passeport": {
 "etapes": 0,
 "fini": false
 },
-"vu": "2026-11-05"
+"vu": "2027-01-02"
 },
 "koyatomi_i": {
 "nom": "Koyatomi_i",
@@ -2351,7 +2351,7 @@
 "dans": 8,
 "niveau": 1,
 "pour": 100,
-"rang": 42,
+"rang": 43,
 "titre": "Novice",
 "xp": 8
 },
@@ -2574,7 +2574,7 @@
 "dans": 6,
 "niveau": 1,
 "pour": 100,
-"rang": 46,
+"rang": 47,
 "titre": "Novice",
 "xp": 6
 },
